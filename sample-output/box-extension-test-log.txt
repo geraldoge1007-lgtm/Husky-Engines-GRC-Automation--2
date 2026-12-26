@@ -1,0 +1,39 @@
+test_all_controls_positive_and_each_check_negative (test_engine.Tests.test_all_controls_positive_and_each_check_negative) ... ok
+test_boundaries (test_engine.Tests.test_boundaries) ... ok
+test_case_scores (test_engine.Tests.test_case_scores) ... ok
+test_exception_states (test_engine.Tests.test_exception_states) ... ok
+test_http_mock (test_engine.Tests.test_http_mock) ... 127.0.0.1 - - [26/Dec/2026 05:45:37] "GET /passing/CTL-001.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 05:45:37] "GET /passing/CTL-002.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 05:45:37] "GET /passing/CTL-003.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 05:45:37] "GET /passing/CTL-004.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 05:45:37] "GET /passing/CTL-005.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 05:45:37] "GET /passing/CTL-006.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 05:45:37] "GET /passing/CTL-007.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 05:45:37] "GET /passing/CTL-008.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 05:45:37] "GET /passing/CTL-009.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 05:45:37] "GET /passing/CTL-010.json HTTP/1.1" 200 -
+ok
+test_iam_rate (test_engine.Tests.test_iam_rate) ... ok
+test_invalid_risk (test_engine.Tests.test_invalid_risk) ... ok
+test_manifest_and_dashboard (test_engine.Tests.test_manifest_and_dashboard) ... ok
+test_missing_source (test_engine.Tests.test_missing_source) ... ok
+test_model_identity (test_engine.Tests.test_model_identity) ... ok
+test_safety_escalation (test_engine.Tests.test_safety_escalation) ... ok
+test_scope_and_population (test_engine.Tests.test_scope_and_population) ... ok
+test_create_mock (test_remediation.RemediationTests.test_create_mock) ... ok
+test_no_duplicate_issue_mock (test_remediation.RemediationTests.test_no_duplicate_issue_mock) ... ok
+test_plan_idempotent_and_integrity_checked (test_remediation.RemediationTests.test_plan_idempotent_and_integrity_checked) ... ok
+test_reopen_mock (test_remediation.RemediationTests.test_reopen_mock) ... ok
+test_catalog (test_saas_extension.SaaSTests.test_catalog) ... ok
+test_release (test_saas_extension.SaaSTests.test_release) ... ok
+test_storage (test_saas_extension.SaaSTests.test_storage) ... ok
+test_tenant (test_saas_extension.SaaSTests.test_tenant) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.731s
+
+OK
+created
+Existing issue #7: FND-003-test (not duplicated)
+reopened
+Existing issue #7: FND-003-test (not duplicated)

@@ -1,0 +1,37 @@
+[
+  {
+    "title": "[SIMULATION] FND-001-4cd2833645a3 CTL-001 corrective action",
+    "body": "Simulation only.\n\nRisk: R-001\nControl: CTL-001\nOwner: Head of Vehicle Engineering\nFailed checks: Evidence unavailable or invalid\n\nReview protected evidence, remediate and obtain independent retest. Do not close automatically.",
+    "id": "FND-001-4cd2833645a3"
+  },
+  {
+    "title": "[SIMULATION] FND-003-6d7d1a0613ae CTL-003 corrective action",
+    "body": "Simulation only.\n\nRisk: R-003\nControl: CTL-003\nOwner: Head of IAM\nFailed checks: mfa_enforced\n\nReview protected evidence, remediate and obtain independent retest. Do not close automatically.",
+    "id": "FND-003-6d7d1a0613ae"
+  },
+  {
+    "title": "[SIMULATION] FND-004-4cd2833645a3 CTL-004 corrective action",
+    "body": "Simulation only.\n\nRisk: R-004\nControl: CTL-004\nOwner: Head of Privacy\nFailed checks: Evidence unavailable or invalid\n\nReview protected evidence, remediate and obtain independent retest. Do not close automatically.",
+    "id": "FND-004-4cd2833645a3"
+  },
+  {
+    "title": "[SIMULATION] FND-007-053619a61ed2 CTL-007 corrective action",
+    "body": "Simulation only.\n\nRisk: R-007\nControl: CTL-007\nOwner: Head of Security Engineering\nFailed checks: baseline_verified\n\nReview protected evidence, remediate and obtain independent retest. Do not close automatically.",
+    "id": "FND-007-053619a61ed2"
+  },
+  {
+    "title": "[SIMULATION] FND-008-c43f1522d4b0 CTL-008 corrective action",
+    "body": "Simulation only.\n\nRisk: R-008\nControl: CTL-008\nOwner: Head of Procurement\nFailed checks: assessment_approved\n\nReview protected evidence, remediate and obtain independent retest. Do not close automatically.",
+    "id": "FND-008-c43f1522d4b0"
+  },
+  {
+    "title": "[SIMULATION] FND-009-9677a25c821a CTL-009 corrective action",
+    "body": "Simulation only.\n\nRisk: R-009\nControl: CTL-009\nOwner: Head of Business Continuity\nFailed checks: rto_met\n\nReview protected evidence, remediate and obtain independent retest. Do not close automatically.",
+    "id": "FND-009-9677a25c821a"
+  },
+  {
+    "title": "[SIMULATION] FND-010-c8f45d2efae5 CTL-010 corrective action",
+    "body": "Simulation only.\n\nRisk: R-010\nControl: CTL-010\nOwner: Head of Security Operations\nFailed checks: telemetry_current\n\nReview protected evidence, remediate and obtain independent retest. Do not close automatically.",
+    "id": "FND-010-c8f45d2efae5"
+  }
+]

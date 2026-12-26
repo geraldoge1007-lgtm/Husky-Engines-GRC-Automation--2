@@ -1,0 +1,13 @@
+status: Proposed lab policy; requires owner approval
+clock: elapsed UTC hours; first observation persists across report bundles
+hours:
+  Critical: 24
+  High: 168
+  Moderate: 720
+  Low: 2160
+rules:
+  - Inherent score is a conservative triage proxy, not confirmed finding severity.
+  - Prior sealed report is mandatory for persistent SLA tracking across runs.
+  - Exceptions never turn failures into passes.
+  - Passing retest marks RETEST_PENDING, never closed.
+  - Critical exception durations must be reviewed case by case; lab rejects automated approval.

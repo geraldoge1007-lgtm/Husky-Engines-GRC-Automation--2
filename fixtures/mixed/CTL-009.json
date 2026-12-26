@@ -1,0 +1,26 @@
+{
+  "environment": "simulation",
+  "source": "Backup and recovery platform",
+  "control_id": "CTL-009",
+  "collected_at": "2026-01-15T10:00:00Z",
+  "complete": true,
+  "expected_count": 2,
+  "records": [
+    {
+      "asset_id": "demo-009-1",
+      "bia_approved": true,
+      "backup_current": true,
+      "restore_test_current": true,
+      "rto_met": true,
+      "rpo_met": true
+    },
+    {
+      "asset_id": "demo-009-2",
+      "bia_approved": true,
+      "backup_current": true,
+      "restore_test_current": true,
+      "rto_met": false,
+      "rpo_met": true
+    }
+  ]
+}

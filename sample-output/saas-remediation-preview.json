@@ -1,0 +1,12 @@
+[
+  {
+    "title": "[SIMULATION] SA-FND-002 SA-C002 corrective action",
+    "body": "Simulation only.\n\nRisk: SA-R002\nControl: SA-C002\nOwner: Cloud Security\nFailed checks: Public access prevention not explicitly enforced\n\nReview protected evidence, remediate and obtain independent retest. Do not close automatically.",
+    "id": "SA-FND-002"
+  },
+  {
+    "title": "[SIMULATION] SA-FND-005 SA-C005 corrective action",
+    "body": "Simulation only.\n\nRisk: SA-R005\nControl: SA-C005\nOwner: AI Security\nFailed checks: Approval missing\n\nReview protected evidence, remediate and obtain independent retest. Do not close automatically.",
+    "id": "SA-FND-005"
+  }
+]

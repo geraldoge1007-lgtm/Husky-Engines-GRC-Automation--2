@@ -1,0 +1,24 @@
+{
+  "environment": "simulation",
+  "source": "IAM and PAM",
+  "control_id": "CTL-003",
+  "collected_at": "2026-01-15T10:00:00Z",
+  "complete": true,
+  "expected_count": 2,
+  "records": [
+    {
+      "asset_id": "demo-003-1",
+      "mfa_enforced": true,
+      "least_privilege_verified": true,
+      "access_review_current": true,
+      "authorization_verified": true
+    },
+    {
+      "asset_id": "demo-003-2",
+      "mfa_enforced": false,
+      "least_privilege_verified": true,
+      "access_review_current": true,
+      "authorization_verified": true
+    }
+  ]
+}

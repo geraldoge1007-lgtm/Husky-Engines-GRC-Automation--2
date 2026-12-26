@@ -1,0 +1,42 @@
+{
+  "control_id": "CTL-001",
+  "risk_id": "R-001",
+  "test_id": "TST-001",
+  "owner": "Head of Vehicle Engineering",
+  "environment": "simulation",
+  "assessment_method": "automated subset",
+  "assessment_as_of": "2026-01-15T12:00:00Z",
+  "executed_at": "2026-12-26T05:04:29.608717+00:00",
+  "commit_sha": "local",
+  "run_id": "local",
+  "run_attempt": "local",
+  "execution_identity": "local",
+  "source": "PKI and isolated vehicle test platform",
+  "source_sha256": "ca92cb254548af410ff481477d60bb1991ba61909dd5b0486f151d9810d88695",
+  "policy_sha256": "6dedbe9bdff8aae0008e2bbe66f5e15567fd9c1d3bc7ec0bb58fc2bc8e685e16",
+  "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+  "target_percent": 100,
+  "status": "ERROR",
+  "observed_percent": null,
+  "population": null,
+  "findings": [],
+  "errors": [
+    "stale or future snapshot"
+  ],
+  "source_collected_at": "2026-01-01T00:00:00Z",
+  "mapping": {
+    "control_id": "CTL-001",
+    "nist_800_53_rev5": [
+      "SC-7",
+      "SC-8",
+      "SI-7"
+    ],
+    "iso_27001_2022_annex_a": [
+      "A.8.20",
+      "A.8.22",
+      "A.8.24"
+    ],
+    "additional_alignment": "ISO/SAE 21434",
+    "qualification": "Representative; validate applicability and test scope"
+  }
+}

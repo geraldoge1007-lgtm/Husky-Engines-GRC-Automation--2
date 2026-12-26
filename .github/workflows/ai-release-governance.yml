@@ -1,0 +1,39 @@
+name: AI release policy lab
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      deny_demo:
+        description: Select intentionally invalid fixture
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  opa-governance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: open-policy-agent/setup-opa@v2
+        with:
+          version: '1.0.0'
+      - run: opa test policies/ -v --fail-on-empty
+      - name: Evaluate release and record decision
+        env:
+          DENY_DEMO: ${{ inputs.deny_demo }}
+        shell: bash
+        run: |
+          mkdir -p out/opa
+          fixture=fixtures/release.json
+          if [ "$DENY_DEMO" = "true" ]; then fixture=fixtures/release-denied.json; fi
+          opa eval --format=json -d policies/ai_release.rego -i "$fixture" 'data.husky.ai_release' > out/opa/decision.json
+          opa eval --fail -d policies/ai_release.rego -i "$fixture" 'data.husky.ai_release.allow == true'
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: simulated-ai-gate
+          path: out/opa/
+          retention-days: 14

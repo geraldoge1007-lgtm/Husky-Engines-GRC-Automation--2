@@ -1,0 +1,43 @@
+{
+  "control_id": "CTL-006",
+  "risk_id": "R-006",
+  "test_id": "TST-006",
+  "owner": "Head of DevSecOps",
+  "environment": "simulation",
+  "assessment_method": "automated subset",
+  "assessment_as_of": "2026-01-15T12:00:00Z",
+  "executed_at": "2026-12-26T05:04:29.610020+00:00",
+  "commit_sha": "local",
+  "run_id": "local",
+  "run_attempt": "local",
+  "execution_identity": "local",
+  "source": "CI/CD and artifact registry",
+  "source_sha256": "a52e860aa25c7d4b8dc3a6b4906fac57272847896faadb757d9d32d3c61aff5b",
+  "policy_sha256": "82109daf7c38d711a68a8d2bfc462a8151a581aef19ce94d321396fb7d3894ec",
+  "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+  "target_percent": 100,
+  "status": "PASS",
+  "observed_percent": 100.0,
+  "population": 2,
+  "findings": [],
+  "errors": [],
+  "source_collected_at": "2026-01-15T10:00:00Z",
+  "mapping": {
+    "control_id": "CTL-006",
+    "nist_800_53_rev5": [
+      "SA-10",
+      "SA-11",
+      "SR-4",
+      "SR-11",
+      "SI-7"
+    ],
+    "iso_27001_2022_annex_a": [
+      "A.8.25",
+      "A.8.28",
+      "A.8.29",
+      "A.8.32"
+    ],
+    "additional_alignment": "NIST SSDF; UNECE R156 where applicable",
+    "qualification": "Representative; validate applicability and test scope"
+  }
+}

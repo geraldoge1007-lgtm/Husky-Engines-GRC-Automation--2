@@ -1,0 +1,8 @@
+{
+  "mode": "simulation",
+  "as_of": "2026-01-17T12:00:00+00:00",
+  "executed_at": "2026-12-26T18:29:26.812556+00:00",
+  "run_id": "local",
+  "commit": "local",
+  "assurance": "No production reliance; source authentication and independent approval not proven"
+}

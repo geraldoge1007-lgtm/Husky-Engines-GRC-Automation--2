@@ -1,0 +1,6 @@
+ai-release-governance.yml/opa-governance: review and pin open-policy-agent/setup-opa@v2
+gcp-evidence.yml/collect: review and pin google-github-actions/auth@v3
+gcp-terraform-validate.yml/gcp-terraform: review and pin hashicorp/setup-terraform@v3
+saas-sdlc.yml/secrets: review and pin aquasecurity/trivy-action@0.28.0
+terraform-check.yml/validate: review and pin hashicorp/setup-terraform@v3
+10 workflow files checked; 5 mutable refs

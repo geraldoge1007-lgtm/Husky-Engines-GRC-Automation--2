@@ -1,0 +1,122 @@
+status: Case-study hypotheses only; Legal must verify current laws and contracts
+obligations:
+- obligation_id: OBL-001
+  framework: HIPAA
+  preliminary_applicability: Conditional
+  validation_required: Covered entity/business associate and PHI handling
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-002
+  framework: PIPEDA
+  preliminary_applicability: Conditional
+  validation_required: Canadian commercial personal information processing
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-003
+  framework: CCPA/CPRA
+  preliminary_applicability: Conditional
+  validation_required: California scope and thresholds
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-004
+  framework: POPIA
+  preliminary_applicability: Conditional
+  validation_required: South African territorial scope
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-005
+  framework: FAR/DFARS
+  preliminary_applicability: Contract-dependent
+  validation_required: Executed incorporated clauses
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-006
+  framework: CMMC
+  preliminary_applicability: Contract-dependent
+  validation_required: DoD contract-specific requirement
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-007
+  framework: NIST SP 800-171
+  preliminary_applicability: Conditional
+  validation_required: CUI and applicable requirements
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-008
+  framework: NIST AI RMF
+  preliminary_applicability: Recommended
+  validation_required: AI governance scope
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-009
+  framework: NIST CSF 2.0
+  preliminary_applicability: Recommended
+  validation_required: Enterprise security scope
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-010
+  framework: ISO 27001
+  preliminary_applicability: Recommended or contractual
+  validation_required: Certification/customer scope
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-011
+  framework: ISO 26262
+  preliminary_applicability: Potentially relevant
+  validation_required: Functional safety scope
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-012
+  framework: ISO 21448
+  preliminary_applicability: Potentially relevant
+  validation_required: Intended functionality safety
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-013
+  framework: ISO/SAE 21434
+  preliminary_applicability: Potentially relevant
+  validation_required: Automotive cybersecurity scope
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-014
+  framework: UNECE R155/R156
+  preliminary_applicability: Market-dependent
+  validation_required: Market and type approval
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005
+- obligation_id: OBL-015
+  framework: EU AI Act
+  preliminary_applicability: Jurisdiction/product dependent
+  validation_required: Market and classification
+  decision: Pending legal review
+  owner: Legal and contract owner
+  control_ids:
+  - CTL-005

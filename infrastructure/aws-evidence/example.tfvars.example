@@ -1,0 +1,4 @@
+region = "us-east-1"
+bucket_name = "replace-with-approved-unique-name"
+kms_key_arn = "arn:aws:kms:REGION:ACCOUNT:key/KEY-ID"
+retention_days = 90

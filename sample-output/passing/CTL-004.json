@@ -1,0 +1,41 @@
+{
+  "control_id": "CTL-004",
+  "risk_id": "R-004",
+  "test_id": "TST-004",
+  "owner": "Head of Privacy",
+  "environment": "simulation",
+  "assessment_method": "automated subset",
+  "assessment_as_of": "2026-01-15T12:00:00Z",
+  "executed_at": "2026-12-26T05:04:29.768431+00:00",
+  "commit_sha": "local",
+  "run_id": "local",
+  "run_attempt": "local",
+  "execution_identity": "local",
+  "source": "Cloud inventory and privacy register",
+  "source_sha256": "b8aa108fa3b703bc1f23c85de7650d955a754db681a81afa4065776f29f0b55c",
+  "policy_sha256": "1fe7172529065746420080fc3cbd93ca473bd9dc5f5c8d80626432f7bd89d0c2",
+  "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+  "target_percent": 100,
+  "status": "PASS",
+  "observed_percent": 100.0,
+  "population": 2,
+  "findings": [],
+  "errors": [],
+  "source_collected_at": "2026-01-15T10:00:00Z",
+  "mapping": {
+    "control_id": "CTL-004",
+    "nist_800_53_rev5": [
+      "SC-28",
+      "PT-2",
+      "PT-3",
+      "SI-12"
+    ],
+    "iso_27001_2022_annex_a": [
+      "A.5.31",
+      "A.5.34",
+      "A.8.24"
+    ],
+    "additional_alignment": "Applicable privacy legislation",
+    "qualification": "Representative; validate applicability and test scope"
+  }
+}

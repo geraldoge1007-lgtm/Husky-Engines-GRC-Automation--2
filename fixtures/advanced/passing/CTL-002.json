@@ -1,0 +1,28 @@
+{
+  "environment": "simulation",
+  "source": "Synthetic normalized adapter claims; no live system",
+  "control_id": "CTL-002",
+  "collected_at": "2026-01-15T10:00:00Z",
+  "complete": true,
+  "expected_count": 2,
+  "records": [
+    {
+      "asset_id": "CTL-002-demo-1",
+      "dataset_lineage_verified": true,
+      "safety_tests_passed": true,
+      "security_tests_passed": true,
+      "independent_approval": true,
+      "rollback_plan_verified": true,
+      "artifact_signature_verified": true
+    },
+    {
+      "asset_id": "CTL-002-demo-2",
+      "dataset_lineage_verified": true,
+      "safety_tests_passed": true,
+      "security_tests_passed": true,
+      "independent_approval": true,
+      "rollback_plan_verified": true,
+      "artifact_signature_verified": true
+    }
+  ]
+}

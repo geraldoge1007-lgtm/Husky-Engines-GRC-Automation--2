@@ -1,0 +1,422 @@
+[
+  {
+    "control_id": "CTL-001",
+    "risk_id": "R-001",
+    "test_id": "TST-001",
+    "owner": "Head of Vehicle Engineering",
+    "environment": "simulation",
+    "assessment_method": "automated subset",
+    "assessment_as_of": "2026-01-15T12:00:00Z",
+    "executed_at": "2026-12-26T05:04:29.766635+00:00",
+    "commit_sha": "local",
+    "run_id": "local",
+    "run_attempt": "local",
+    "execution_identity": "local",
+    "source": "PKI and isolated vehicle test platform",
+    "source_sha256": "aed4fa2a28f6e93f34c431bad6d38dbb9568d44c4d2dcaafee0343ffaea01e36",
+    "policy_sha256": "6dedbe9bdff8aae0008e2bbe66f5e15567fd9c1d3bc7ec0bb58fc2bc8e685e16",
+    "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+    "target_percent": 100,
+    "status": "PASS",
+    "observed_percent": 100.0,
+    "population": 2,
+    "findings": [],
+    "errors": [],
+    "source_collected_at": "2026-01-15T10:00:00Z",
+    "mapping": {
+      "control_id": "CTL-001",
+      "nist_800_53_rev5": [
+        "SC-7",
+        "SC-8",
+        "SI-7"
+      ],
+      "iso_27001_2022_annex_a": [
+        "A.8.20",
+        "A.8.22",
+        "A.8.24"
+      ],
+      "additional_alignment": "ISO/SAE 21434",
+      "qualification": "Representative; validate applicability and test scope"
+    }
+  },
+  {
+    "control_id": "CTL-002",
+    "risk_id": "R-002",
+    "test_id": "TST-002",
+    "owner": "Head of AI Engineering",
+    "environment": "simulation",
+    "assessment_method": "automated subset",
+    "assessment_as_of": "2026-01-15T12:00:00Z",
+    "executed_at": "2026-12-26T05:04:29.767509+00:00",
+    "commit_sha": "local",
+    "run_id": "local",
+    "run_attempt": "local",
+    "execution_identity": "local",
+    "source": "Model registry and independent safety validation",
+    "source_sha256": "9868f81c0137fb350305af62b7b4bb71b78f3af667cc3c866dc07118cdaaf58e",
+    "policy_sha256": "2b9efd06b949ebe71fe0300bb17b61e5fa072e6cb0c9408e88c242f0cbd659f0",
+    "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+    "target_percent": 100,
+    "status": "PASS",
+    "observed_percent": 100.0,
+    "population": 2,
+    "findings": [],
+    "errors": [],
+    "source_collected_at": "2026-01-15T10:00:00Z",
+    "mapping": {
+      "control_id": "CTL-002",
+      "nist_800_53_rev5": [
+        "RA-3",
+        "SA-11",
+        "CA-7"
+      ],
+      "iso_27001_2022_annex_a": [
+        "A.8.25",
+        "A.8.29",
+        "A.8.32"
+      ],
+      "additional_alignment": "NIST AI RMF; ISO 42001; ISO 21448",
+      "qualification": "Representative; validate applicability and test scope"
+    }
+  },
+  {
+    "control_id": "CTL-003",
+    "risk_id": "R-003",
+    "test_id": "TST-003",
+    "owner": "Head of IAM",
+    "environment": "simulation",
+    "assessment_method": "automated subset",
+    "assessment_as_of": "2026-01-15T12:00:00Z",
+    "executed_at": "2026-12-26T05:04:29.768007+00:00",
+    "commit_sha": "local",
+    "run_id": "local",
+    "run_attempt": "local",
+    "execution_identity": "local",
+    "source": "IAM and PAM",
+    "source_sha256": "7351f0457d1078d0a5ff62f5d02126fb36297ee13be6b1881cef58a6e0f29931",
+    "policy_sha256": "6bef57a1c5a77dee5be3d708fbf7c42b2aba9b23e755942febf34d448cfdc473",
+    "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+    "target_percent": 100,
+    "status": "PASS",
+    "observed_percent": 100.0,
+    "population": 2,
+    "findings": [],
+    "errors": [],
+    "source_collected_at": "2026-01-15T10:00:00Z",
+    "mapping": {
+      "control_id": "CTL-003",
+      "nist_800_53_rev5": [
+        "AC-2",
+        "AC-3",
+        "AC-6",
+        "IA-2"
+      ],
+      "iso_27001_2022_annex_a": [
+        "A.5.15",
+        "A.5.16",
+        "A.5.17",
+        "A.5.18",
+        "A.8.2",
+        "A.8.5"
+      ],
+      "additional_alignment": "NIST CSF Protect",
+      "qualification": "Representative; validate applicability and test scope"
+    }
+  },
+  {
+    "control_id": "CTL-004",
+    "risk_id": "R-004",
+    "test_id": "TST-004",
+    "owner": "Head of Privacy",
+    "environment": "simulation",
+    "assessment_method": "automated subset",
+    "assessment_as_of": "2026-01-15T12:00:00Z",
+    "executed_at": "2026-12-26T05:04:29.768431+00:00",
+    "commit_sha": "local",
+    "run_id": "local",
+    "run_attempt": "local",
+    "execution_identity": "local",
+    "source": "Cloud inventory and privacy register",
+    "source_sha256": "b8aa108fa3b703bc1f23c85de7650d955a754db681a81afa4065776f29f0b55c",
+    "policy_sha256": "1fe7172529065746420080fc3cbd93ca473bd9dc5f5c8d80626432f7bd89d0c2",
+    "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+    "target_percent": 100,
+    "status": "PASS",
+    "observed_percent": 100.0,
+    "population": 2,
+    "findings": [],
+    "errors": [],
+    "source_collected_at": "2026-01-15T10:00:00Z",
+    "mapping": {
+      "control_id": "CTL-004",
+      "nist_800_53_rev5": [
+        "SC-28",
+        "PT-2",
+        "PT-3",
+        "SI-12"
+      ],
+      "iso_27001_2022_annex_a": [
+        "A.5.31",
+        "A.5.34",
+        "A.8.24"
+      ],
+      "additional_alignment": "Applicable privacy legislation",
+      "qualification": "Representative; validate applicability and test scope"
+    }
+  },
+  {
+    "control_id": "CTL-005",
+    "risk_id": "R-005",
+    "test_id": "TST-005",
+    "owner": "Head of Compliance",
+    "environment": "simulation",
+    "assessment_method": "automated subset",
+    "assessment_as_of": "2026-01-15T12:00:00Z",
+    "executed_at": "2026-12-26T05:04:29.768613+00:00",
+    "commit_sha": "local",
+    "run_id": "local",
+    "run_attempt": "local",
+    "execution_identity": "local",
+    "source": "Approved obligations register",
+    "source_sha256": "f5ff17a6814f27c5506765a8823405d72bc152046ecc4a27d94c9cfdb3ea4ece",
+    "policy_sha256": "f3d17396f57c411abfa96beb8f7cbc0f92bad05332ff805cd66b3500f3d97b66",
+    "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+    "target_percent": 100,
+    "status": "PASS",
+    "observed_percent": 100.0,
+    "population": 2,
+    "findings": [],
+    "errors": [],
+    "source_collected_at": "2026-01-15T10:00:00Z",
+    "mapping": {
+      "control_id": "CTL-005",
+      "nist_800_53_rev5": [
+        "PL-2",
+        "CA-2",
+        "CA-5"
+      ],
+      "iso_27001_2022_annex_a": [
+        "A.5.31",
+        "A.5.35",
+        "A.5.36"
+      ],
+      "additional_alignment": "Applicable FAR/DFARS/CMMC",
+      "qualification": "Representative; validate applicability and test scope"
+    }
+  },
+  {
+    "control_id": "CTL-006",
+    "risk_id": "R-006",
+    "test_id": "TST-006",
+    "owner": "Head of DevSecOps",
+    "environment": "simulation",
+    "assessment_method": "automated subset",
+    "assessment_as_of": "2026-01-15T12:00:00Z",
+    "executed_at": "2026-12-26T05:04:29.769709+00:00",
+    "commit_sha": "local",
+    "run_id": "local",
+    "run_attempt": "local",
+    "execution_identity": "local",
+    "source": "CI/CD and artifact registry",
+    "source_sha256": "a52e860aa25c7d4b8dc3a6b4906fac57272847896faadb757d9d32d3c61aff5b",
+    "policy_sha256": "82109daf7c38d711a68a8d2bfc462a8151a581aef19ce94d321396fb7d3894ec",
+    "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+    "target_percent": 100,
+    "status": "PASS",
+    "observed_percent": 100.0,
+    "population": 2,
+    "findings": [],
+    "errors": [],
+    "source_collected_at": "2026-01-15T10:00:00Z",
+    "mapping": {
+      "control_id": "CTL-006",
+      "nist_800_53_rev5": [
+        "SA-10",
+        "SA-11",
+        "SR-4",
+        "SR-11",
+        "SI-7"
+      ],
+      "iso_27001_2022_annex_a": [
+        "A.8.25",
+        "A.8.28",
+        "A.8.29",
+        "A.8.32"
+      ],
+      "additional_alignment": "NIST SSDF; UNECE R156 where applicable",
+      "qualification": "Representative; validate applicability and test scope"
+    }
+  },
+  {
+    "control_id": "CTL-007",
+    "risk_id": "R-007",
+    "test_id": "TST-007",
+    "owner": "Head of Security Engineering",
+    "environment": "simulation",
+    "assessment_method": "automated subset",
+    "assessment_as_of": "2026-01-15T12:00:00Z",
+    "executed_at": "2026-12-26T05:04:29.769963+00:00",
+    "commit_sha": "local",
+    "run_id": "local",
+    "run_attempt": "local",
+    "execution_identity": "local",
+    "source": "Scanner and asset inventory",
+    "source_sha256": "d56d01f0af731bcb6dc83b9d4243f78456347fd9ed22e31d1235c7de0d47ac27",
+    "policy_sha256": "88c2ff95b86ec9739c7a8717754841588a935d42b35e7b46f1be953009211f92",
+    "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+    "target_percent": 100,
+    "status": "PASS",
+    "observed_percent": 100.0,
+    "population": 2,
+    "findings": [],
+    "errors": [],
+    "source_collected_at": "2026-01-15T10:00:00Z",
+    "mapping": {
+      "control_id": "CTL-007",
+      "nist_800_53_rev5": [
+        "RA-5",
+        "SI-2",
+        "CM-2",
+        "CM-6"
+      ],
+      "iso_27001_2022_annex_a": [
+        "A.8.8",
+        "A.8.9"
+      ],
+      "additional_alignment": "CIS Controls 4 and 7",
+      "qualification": "Representative; validate applicability and test scope"
+    }
+  },
+  {
+    "control_id": "CTL-008",
+    "risk_id": "R-008",
+    "test_id": "TST-008",
+    "owner": "Head of Procurement",
+    "environment": "simulation",
+    "assessment_method": "automated subset",
+    "assessment_as_of": "2026-01-15T12:00:00Z",
+    "executed_at": "2026-12-26T05:04:29.770131+00:00",
+    "commit_sha": "local",
+    "run_id": "local",
+    "run_attempt": "local",
+    "execution_identity": "local",
+    "source": "Vendor risk register",
+    "source_sha256": "eea96acef2dc0706f924585e30dcfa1273cadf6b127ef88c36ad08e95323741e",
+    "policy_sha256": "8c5ecb90b0d6b1f353966d364495d3067fe59cf1611be74740b88c12519c5d6a",
+    "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+    "target_percent": 100,
+    "status": "PASS",
+    "observed_percent": 100.0,
+    "population": 2,
+    "findings": [],
+    "errors": [],
+    "source_collected_at": "2026-01-15T10:00:00Z",
+    "mapping": {
+      "control_id": "CTL-008",
+      "nist_800_53_rev5": [
+        "SR-3",
+        "SR-5",
+        "SR-6",
+        "SA-9"
+      ],
+      "iso_27001_2022_annex_a": [
+        "A.5.19",
+        "A.5.20",
+        "A.5.21",
+        "A.5.22",
+        "A.5.23"
+      ],
+      "additional_alignment": "NIST CSF GV.SC",
+      "qualification": "Representative; validate applicability and test scope"
+    }
+  },
+  {
+    "control_id": "CTL-009",
+    "risk_id": "R-009",
+    "test_id": "TST-009",
+    "owner": "Head of Business Continuity",
+    "environment": "simulation",
+    "assessment_method": "automated subset",
+    "assessment_as_of": "2026-01-15T12:00:00Z",
+    "executed_at": "2026-12-26T05:04:29.770331+00:00",
+    "commit_sha": "local",
+    "run_id": "local",
+    "run_attempt": "local",
+    "execution_identity": "local",
+    "source": "Backup and recovery platform",
+    "source_sha256": "2f01c95e0e327bd75a0c4d0e9ddd89cea03916ad8bda115e319953291d8b3188",
+    "policy_sha256": "79ad30e3831314fbc3cc16008cd27dc5217542f9818b0ec9ee059e6921ad298f",
+    "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+    "target_percent": 100,
+    "status": "PASS",
+    "observed_percent": 100.0,
+    "population": 2,
+    "findings": [],
+    "errors": [],
+    "source_collected_at": "2026-01-15T10:00:00Z",
+    "mapping": {
+      "control_id": "CTL-009",
+      "nist_800_53_rev5": [
+        "CP-2",
+        "CP-4",
+        "CP-9",
+        "CP-10"
+      ],
+      "iso_27001_2022_annex_a": [
+        "A.5.29",
+        "A.5.30",
+        "A.8.13",
+        "A.8.14"
+      ],
+      "additional_alignment": "ISO 22301",
+      "qualification": "Representative; validate applicability and test scope"
+    }
+  },
+  {
+    "control_id": "CTL-010",
+    "risk_id": "R-010",
+    "test_id": "TST-010",
+    "owner": "Head of Security Operations",
+    "environment": "simulation",
+    "assessment_method": "automated subset",
+    "assessment_as_of": "2026-01-15T12:00:00Z",
+    "executed_at": "2026-12-26T05:04:29.770483+00:00",
+    "commit_sha": "local",
+    "run_id": "local",
+    "run_attempt": "local",
+    "execution_identity": "local",
+    "source": "SIEM and incident case management",
+    "source_sha256": "f7479aab09d1f9fc91d2e6af3a7370c4620423ec03530e75ac2eddbc68a90f36",
+    "policy_sha256": "212b71d7cd3a09cb31d5bb8471623e425056d05bf48c8602d1e7df339727f643",
+    "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+    "target_percent": 100,
+    "status": "PASS",
+    "observed_percent": 100.0,
+    "population": 2,
+    "findings": [],
+    "errors": [],
+    "source_collected_at": "2026-01-15T10:00:00Z",
+    "mapping": {
+      "control_id": "CTL-010",
+      "nist_800_53_rev5": [
+        "AU-2",
+        "AU-6",
+        "SI-4",
+        "IR-4",
+        "IR-6",
+        "IR-8"
+      ],
+      "iso_27001_2022_annex_a": [
+        "A.8.15",
+        "A.8.16",
+        "A.5.24",
+        "A.5.25",
+        "A.5.26",
+        "A.5.27",
+        "A.5.28"
+      ],
+      "additional_alignment": "NIST CSF Detect, Respond, Recover",
+      "qualification": "Representative; validate applicability and test scope"
+    }
+  }
+]

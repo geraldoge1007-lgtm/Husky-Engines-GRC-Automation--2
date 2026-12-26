@@ -1,0 +1,28 @@
+{
+  "environment": "simulation",
+  "source": "CI/CD and artifact registry",
+  "control_id": "CTL-006",
+  "collected_at": "2026-01-15T10:00:00Z",
+  "complete": true,
+  "expected_count": 2,
+  "records": [
+    {
+      "asset_id": "demo-006-1",
+      "sast_passed": true,
+      "sca_passed": true,
+      "secret_scan_passed": true,
+      "sbom_present": true,
+      "signature_verified": true,
+      "release_approved": true
+    },
+    {
+      "asset_id": "demo-006-2",
+      "sast_passed": true,
+      "sca_passed": true,
+      "secret_scan_passed": true,
+      "sbom_present": true,
+      "signature_verified": true,
+      "release_approved": true
+    }
+  ]
+}

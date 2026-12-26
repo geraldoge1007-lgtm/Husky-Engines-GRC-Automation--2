@@ -1,0 +1,738 @@
+controls:
+- control_id: CTL-001
+  risk_id: R-001
+  title: Vehicle cybersecurity and communications security
+  risk_title: Autonomous vehicle cybersecurity
+  owner: Head of Vehicle Engineering
+  risk_owner: Head of Vehicle Engineering
+  likelihood: 4
+  impact: 5
+  target: 5
+  residual: null
+  checks:
+  - certificate_valid
+  - segmentation_verified
+  - signed_update_verified
+  frequency: Daily / release
+  source: PKI and isolated vehicle test platform
+  evidence: CTL-001.json
+  scope: Vehicle gateways
+  requirement: All in-scope vehicle gateways must meet approved requirements represented
+    by these checks.
+  test_id: TST-001
+  max_age_hours: 48
+  non_waivable: true
+  release_gate: true
+  frameworks:
+    nist:
+    - SC-7
+    - SC-8
+    - SI-7
+    iso:
+    - A.8.20
+    - A.8.22
+    - A.8.24
+    soc2: CC6.1, CC6.6
+    pci: 7, 11 (if scoped)
+    additional: ISO/SAE 21434
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: CTL-002
+  risk_id: R-002
+  title: AI model governance and safety assurance
+  risk_title: AI model safety and integrity
+  owner: Head of AI Engineering
+  risk_owner: Head of AI Engineering
+  likelihood: 4
+  impact: 5
+  target: 5
+  residual: null
+  checks:
+  - dataset_lineage_verified
+  - safety_tests_passed
+  - security_tests_passed
+  - independent_approval
+  - rollback_plan_verified
+  - artifact_signature_verified
+  frequency: Every release / continuous
+  source: Model registry and independent safety validation
+  evidence: CTL-002.json
+  scope: Model registry
+  requirement: All in-scope model registry must meet approved requirements represented
+    by these checks.
+  test_id: TST-002
+  max_age_hours: 48
+  non_waivable: true
+  release_gate: true
+  frameworks:
+    nist:
+    - RA-3
+    - SA-11
+    - CA-7
+    iso:
+    - A.8.25
+    - A.8.29
+    - A.8.32
+    soc2: CC8.1, CC7.1
+    pci: 6, 11 (if scoped)
+    additional: NIST AI RMF; ISO 42001; ISO 21448
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: CTL-003
+  risk_id: R-003
+  title: Identity and privileged access management
+  risk_title: Identity and privileged access
+  owner: Head of IAM
+  risk_owner: CIO/CTO
+  likelihood: 4
+  impact: 5
+  target: 5
+  residual: null
+  checks:
+  - mfa_enforced
+  - least_privilege_verified
+  - access_review_current
+  - authorization_verified
+  frequency: Daily / quarterly review
+  source: IAM and PAM
+  evidence: CTL-003.json
+  scope: Privileged human accounts
+  requirement: All in-scope privileged human accounts must meet approved requirements
+    represented by these checks.
+  test_id: TST-003
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist:
+    - AC-2
+    - AC-3
+    - AC-6
+    - IA-2
+    iso:
+    - A.5.15
+    - A.5.16
+    - A.5.17
+    - A.5.18
+    - A.8.2
+    - A.8.5
+    soc2: CC6.1, CC6.2, CC6.3
+    pci: 7, 8
+    additional: NIST CSF Protect
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: CTL-004
+  risk_id: R-004
+  title: Data protection and privacy governance
+  risk_title: Data privacy and protection
+  owner: Head of Privacy
+  risk_owner: Privacy executive
+  likelihood: 4
+  impact: 4
+  target: 8
+  residual: null
+  checks:
+  - classified
+  - encryption_verified
+  - access_restricted
+  - retention_approved
+  frequency: Daily / periodic
+  source: Cloud inventory and privacy register
+  evidence: CTL-004.json
+  scope: Sensitive data stores
+  requirement: All in-scope sensitive data stores must meet approved requirements
+    represented by these checks.
+  test_id: TST-004
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist:
+    - SC-28
+    - PT-2
+    - PT-3
+    - SI-12
+    iso:
+    - A.5.31
+    - A.5.34
+    - A.8.24
+    soc2: CC6.1, CC6.7
+    pci: '3'
+    additional: Applicable privacy legislation
+  inherent: 16
+  mapping_status: Representative / applicability pending
+- control_id: CTL-005
+  risk_id: R-005
+  title: Regulatory and contractual compliance management
+  risk_title: Government contract compliance
+  owner: Head of Compliance
+  risk_owner: Head of Contracts
+  likelihood: 3
+  impact: 5
+  target: 5
+  residual: null
+  checks:
+  - owner_assigned
+  - control_mapped
+  - disposition_approved
+  - evidence_current
+  frequency: Daily / intake / quarterly
+  source: Approved obligations register
+  evidence: CTL-005.json
+  scope: Approved obligation register
+  requirement: All in-scope approved obligation register must meet approved requirements
+    represented by these checks.
+  test_id: TST-005
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist:
+    - PL-2
+    - CA-2
+    - CA-5
+    iso:
+    - A.5.31
+    - A.5.35
+    - A.5.36
+    soc2: CC3.1, CC3.2
+    pci: 12 (if scoped)
+    additional: Applicable FAR/DFARS/CMMC
+  inherent: 15
+  mapping_status: Representative / applicability pending
+- control_id: CTL-006
+  risk_id: R-006
+  title: Secure SDLC and software supply chain security
+  risk_title: Software supply chain security
+  owner: Head of DevSecOps
+  risk_owner: CTO
+  likelihood: 4
+  impact: 5
+  target: 5
+  residual: null
+  checks:
+  - sast_passed
+  - sca_passed
+  - secret_scan_passed
+  - sbom_present
+  - signature_verified
+  - release_approved
+  frequency: Every build / release
+  source: CI/CD and artifact registry
+  evidence: CTL-006.json
+  scope: Build artifacts
+  requirement: All in-scope build artifacts must meet approved requirements represented
+    by these checks.
+  test_id: TST-006
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: true
+  frameworks:
+    nist:
+    - SA-10
+    - SA-11
+    - SR-4
+    - SR-11
+    - SI-7
+    iso:
+    - A.8.25
+    - A.8.28
+    - A.8.29
+    - A.8.32
+    soc2: CC8.1, CC7.1
+    pci: 6, 11
+    additional: NIST SSDF; UNECE R156 where applicable
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: CTL-007
+  risk_id: R-007
+  title: Vulnerability and configuration management
+  risk_title: Vulnerability and configuration management
+  owner: Head of Security Engineering
+  risk_owner: CIO/CTO
+  likelihood: 4
+  impact: 4
+  target: 8
+  residual: null
+  checks:
+  - baseline_verified
+  - within_sla
+  frequency: Daily / continuous
+  source: Scanner and asset inventory
+  evidence: CTL-007.json
+  scope: Critical findings and assets
+  requirement: All in-scope critical findings and assets must meet approved requirements
+    represented by these checks.
+  test_id: TST-007
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist:
+    - RA-5
+    - SI-2
+    - CM-2
+    - CM-6
+    iso:
+    - A.8.8
+    - A.8.9
+    soc2: CC7.1, CC7.2
+    pci: 6, 11
+    additional: CIS Controls 4 and 7
+  inherent: 16
+  mapping_status: Representative / applicability pending
+- control_id: CTL-008
+  risk_id: R-008
+  title: Third-party cybersecurity risk management
+  risk_title: Third-party cybersecurity
+  owner: Head of Procurement
+  risk_owner: Head of Procurement
+  likelihood: 3
+  impact: 4
+  target: 8
+  residual: null
+  checks:
+  - assessment_approved
+  - security_clauses_reviewed
+  - treatment_documented
+  - assessment_current
+  frequency: Daily / onboarding / annual
+  source: Vendor risk register
+  evidence: CTL-008.json
+  scope: Critical suppliers
+  requirement: All in-scope critical suppliers must meet approved requirements represented
+    by these checks.
+  test_id: TST-008
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist:
+    - SR-3
+    - SR-5
+    - SR-6
+    - SA-9
+    iso:
+    - A.5.19
+    - A.5.20
+    - A.5.21
+    - A.5.22
+    - A.5.23
+    soc2: CC9.2
+    pci: '12'
+    additional: NIST CSF GV.SC
+  inherent: 12
+  mapping_status: Representative / applicability pending
+- control_id: CTL-009
+  risk_id: R-009
+  title: Business continuity and disaster recovery
+  risk_title: Operational resilience
+  owner: Head of Business Continuity
+  risk_owner: COO
+  likelihood: 4
+  impact: 5
+  target: 10
+  residual: null
+  checks:
+  - bia_approved
+  - backup_current
+  - restore_test_current
+  - rto_met
+  - rpo_met
+  frequency: Daily / periodic exercises
+  source: Backup and recovery platform
+  evidence: CTL-009.json
+  scope: Critical services
+  requirement: All in-scope critical services must meet approved requirements represented
+    by these checks.
+  test_id: TST-009
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist:
+    - CP-2
+    - CP-4
+    - CP-9
+    - CP-10
+    iso:
+    - A.5.29
+    - A.5.30
+    - A.8.13
+    - A.8.14
+    soc2: CC7.5; A1.2 if scoped
+    pci: 12 (if scoped)
+    additional: ISO 22301
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: CTL-010
+  risk_id: R-010
+  title: Security monitoring and incident response
+  risk_title: Security monitoring and incident response
+  owner: Head of Security Operations
+  risk_owner: CISO
+  likelihood: 4
+  impact: 4
+  target: 8
+  residual: null
+  checks:
+  - telemetry_current
+  - detection_validated
+  - response_target_met
+  frequency: Continuous in SIEM / daily snapshot
+  source: SIEM and incident case management
+  evidence: CTL-010.json
+  scope: Critical log sources
+  requirement: All in-scope critical log sources must meet approved requirements represented
+    by these checks.
+  test_id: TST-010
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist:
+    - AU-2
+    - AU-6
+    - SI-4
+    - IR-4
+    - IR-6
+    - IR-8
+    iso:
+    - A.8.15
+    - A.8.16
+    - A.5.24
+    - A.5.25
+    - A.5.26
+    - A.5.27
+    - A.5.28
+    soc2: CC7.2, CC7.3, CC7.4
+    pci: 10, 12
+    additional: NIST CSF Detect, Respond, Recover
+  inherent: 16
+  mapping_status: Representative / applicability pending
+- control_id: SA-C001
+  risk_id: SA-R001
+  title: Tenant isolation
+  risk_title: Tenant isolation
+  owner: Application Security
+  risk_owner: Application Security
+  likelihood: 4
+  impact: 5
+  target: 5
+  residual: null
+  checks:
+  - unauthorized_retrievals_zero
+  - regression_tests_passed
+  - session_binding_verified
+  frequency: per change
+  source: Cross-tenant negative tests and access logs
+  evidence: Cross-tenant negative tests and access logs
+  scope: Approved independent inventory required
+  requirement: Server-side access check on every document retrieval; bind tenant to
+    authenticated session
+  test_id: SA-T001
+  max_age_hours: 48
+  non_waivable: true
+  release_gate: true
+  frameworks:
+    nist: AC-3, AC-4, AC-6
+    iso: A.8.3, A.8.22, A.8.26
+    pci: 7, 11
+    soc2: CC6.1, CC6.3, CC7.1
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: SA-C002
+  risk_id: SA-R002
+  title: GCP storage exposure
+  risk_title: GCP storage exposure
+  owner: Cloud Security
+  risk_owner: Cloud Security
+  likelihood: 4
+  impact: 5
+  target: 5
+  residual: null
+  checks:
+  - public_access_prevention
+  - uniform_access
+  - approved_region
+  - kms_policy_met
+  - no_public_principal
+  frequency: daily / IaC
+  source: Terraform checks and authenticated bucket metadata
+  evidence: Terraform checks and authenticated bucket metadata
+  scope: Approved independent inventory required
+  requirement: Enforce public access prevention, uniform access, approved residence
+    and approved KMS where required
+  test_id: SA-T002
+  max_age_hours: 48
+  non_waivable: true
+  release_gate: true
+  frameworks:
+    nist: AC-3, SC-28, CM-6
+    iso: A.8.3, A.8.9, A.8.24
+    pci: 3, 7
+    soc2: CC6.1, CC6.6, CC6.7
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: SA-C003
+  risk_id: SA-R003
+  title: Privileged identity
+  risk_title: Privileged identity
+  owner: IAM
+  risk_owner: IAM
+  likelihood: 4
+  impact: 5
+  target: 5
+  residual: null
+  checks:
+  - privileged_roles_authorized
+  - independent_review_current
+  - no_unapproved_keys
+  - short_lived_identity
+  frequency: daily / quarterly review
+  source: IAM population and approved access reviews
+  evidence: IAM population and approved access reviews
+  scope: Approved independent inventory required
+  requirement: Least privilege, periodic independent review and short-lived workload
+    identities
+  test_id: SA-T003
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist: AC-2, AC-6, IA-2
+    iso: A.5.15, A.5.18, A.8.2, A.8.5
+    pci: 7, 8
+    soc2: CC6.1, CC6.2, CC6.3
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: SA-C004
+  risk_id: SA-R004
+  title: Data lifecycle
+  risk_title: Data lifecycle
+  owner: Privacy / Data Governance
+  risk_owner: Privacy / Data Governance
+  likelihood: 4
+  impact: 4
+  target: 8
+  residual: null
+  checks:
+  - classification_approved
+  - sharing_restricted
+  - residency_met
+  - retention_met
+  - deletion_hold_tested
+  frequency: daily / lifecycle
+  source: Inventory, retention test and deletion/hold record
+  evidence: Inventory, retention test and deletion/hold record
+  scope: Approved independent inventory required
+  requirement: Classify, restrict sharing and locations; enforce approved retention,
+    deletion and legal hold
+  test_id: SA-T004
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist: PT-2, SI-12, SC-28
+    iso: A.5.12, A.5.34, A.8.10, A.8.12
+    pci: '3'
+    soc2: CC6.5, CC6.7; C1.1/C1.2 if in scope
+  inherent: 16
+  mapping_status: Representative / applicability pending
+- control_id: SA-C005
+  risk_id: SA-R005
+  title: AI and RAG access
+  risk_title: AI and RAG access
+  owner: AI Security
+  risk_owner: AI Security
+  likelihood: 4
+  impact: 5
+  target: 5
+  residual: null
+  checks:
+  - tenant_leaks_zero
+  - canary_leaks_zero
+  - unauthorized_retrievals_zero
+  - evaluation_population_met
+  - groundedness_met
+  - artifact_bound
+  - independent_approval
+  - signature_verified
+  frequency: per release
+  source: Registry metadata, signed evaluation and canary tests
+  evidence: Registry metadata, signed evaluation and canary tests
+  scope: Approved independent inventory required
+  requirement: Tenant-aware retrieval, artifact-bound validation, evaluation thresholds
+    and independent approval
+  test_id: SA-T005
+  max_age_hours: 48
+  non_waivable: true
+  release_gate: true
+  frameworks:
+    nist: AC-3, RA-3, SA-11, SI-4
+    iso: A.8.3, A.8.25, A.8.29, A.8.32
+    pci: 6, 7, 11
+    soc2: CC6.1, CC7.1, CC8.1
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: SA-C006
+  risk_id: SA-R006
+  title: Secure SDLC
+  risk_title: Secure SDLC
+  owner: DevSecOps
+  risk_owner: DevSecOps
+  likelihood: 4
+  impact: 5
+  target: 5
+  residual: null
+  checks:
+  - sast_passed
+  - sca_passed
+  - secret_scan_passed
+  - iac_scan_passed
+  - provenance_verified
+  - release_approved
+  frequency: per build
+  source: Scanner reports and protected checks
+  evidence: Scanner reports and protected checks
+  scope: Approved independent inventory required
+  requirement: SAST, dependency, secret and IaC scans; required gates; signed release
+    provenance
+  test_id: SA-T006
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: true
+  frameworks:
+    nist: SA-11, SI-2, SR-4, SI-7
+    iso: A.8.8, A.8.25, A.8.28, A.8.29, A.8.32
+    pci: 6, 11
+    soc2: CC7.1, CC8.1
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: SA-C007
+  risk_id: SA-R007
+  title: Vulnerability remediation
+  risk_title: Vulnerability remediation
+  owner: Security Operations
+  risk_owner: Security Operations
+  likelihood: 4
+  impact: 4
+  target: 8
+  residual: null
+  checks:
+  - inventory_reconciled
+  - critical_within_sla
+  - independent_retest_verified
+  frequency: daily
+  source: Scanner records, dates and issue history
+  evidence: Scanner records, dates and issue history
+  scope: Approved independent inventory required
+  requirement: Inventory reconciliation, risk-based SLA, independently verified retest
+    and escalation
+  test_id: SA-T007
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist: RA-5, SI-2, CM-8
+    iso: A.8.8, A.8.9
+    pci: 6, 11
+    soc2: CC7.1, CC7.2
+  inherent: 16
+  mapping_status: Representative / applicability pending
+- control_id: SA-C008
+  risk_id: SA-R008
+  title: Third-party and obligations
+  risk_title: Third-party and obligations
+  owner: GRC / Procurement
+  risk_owner: GRC / Procurement
+  likelihood: 3
+  impact: 4
+  target: 8
+  residual: null
+  checks:
+  - supplier_review_current
+  - obligations_mapped
+  - treatment_documented
+  - onboarding_approved
+  frequency: onboarding / annual
+  source: Supplier approval and requirement coverage
+  evidence: Supplier approval and requirement coverage
+  scope: Approved independent inventory required
+  requirement: Approved scope, vendor review, legal obligation mapping and tracked
+    treatment
+  test_id: SA-T008
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist: SR-3, SR-6, SA-9
+    iso: A.5.19, A.5.20, A.5.22, A.5.31
+    pci: '12'
+    soc2: CC9.2
+  inherent: 12
+  mapping_status: Representative / applicability pending
+- control_id: SA-C009
+  risk_id: SA-R009
+  title: Operational resilience
+  risk_title: Operational resilience
+  owner: SRE
+  risk_owner: SRE
+  likelihood: 4
+  impact: 5
+  target: 10
+  residual: null
+  checks:
+  - backup_coverage
+  - restore_test_current
+  - failover_test_current
+  - rto_met
+  - rpo_met
+  frequency: daily / exercises
+  source: Restore reports and measured RTO/RPO
+  evidence: Restore reports and measured RTO/RPO
+  scope: Approved independent inventory required
+  requirement: Test restore and failover against business-approved RTO/RPO; monitor
+    backup coverage
+  test_id: SA-T009
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist: CP-2, CP-4, CP-9, CP-10
+    iso: A.5.29, A.5.30, A.8.13, A.8.14
+    pci: 12 (incident/continuity scope)
+    soc2: CC7.5; A1.2/A1.3 if in scope
+  inherent: 20
+  mapping_status: Representative / applicability pending
+- control_id: SA-C010
+  risk_id: SA-R010
+  title: Logging and response
+  risk_title: Logging and response
+  owner: SOC
+  risk_owner: SOC
+  likelihood: 4
+  impact: 4
+  target: 8
+  residual: null
+  checks:
+  - logging_coverage
+  - telemetry_current
+  - detection_validated
+  - response_target_met
+  frequency: daily
+  source: Audit log coverage and detection exercises
+  evidence: Audit log coverage and detection exercises
+  scope: Approved independent inventory required
+  requirement: Reconcile logging sources; test alert/response and preserve evidence
+  test_id: SA-T010
+  max_age_hours: 48
+  non_waivable: false
+  release_gate: false
+  frameworks:
+    nist: AU-2, AU-6, AU-12, IR-4, SI-4
+    iso: A.8.15, A.8.16, A.5.24, A.5.26
+    pci: 10, 12
+    soc2: CC7.2, CC7.3, CC7.4
+  inherent: 16
+  mapping_status: Representative / applicability pending

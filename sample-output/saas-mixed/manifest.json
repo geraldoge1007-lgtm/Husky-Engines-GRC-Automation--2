@@ -1,0 +1,10 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "control-results.json": "bdc1131ff3e38c30f341f9b1a7fd7752e57b0f254f73b610a5bbf252254b599f",
+    "crosswalk.csv": "25ba0a588afe769d970db8e010b3009f7e1f1ff541f7ae912f4c996e05101758",
+    "dashboard.html": "cbb24b1ffdddce6fcc82fceef1c4d3a0c84d76e79a103c372312572e734661af",
+    "findings.json": "0eb361cb82b0779b90361777f670bbb6322962357b3f15002343c094bbe5437f"
+  },
+  "warning": "Integrity comparison only; not a signature or proof of authenticity."
+}

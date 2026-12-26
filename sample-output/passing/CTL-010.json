@@ -1,0 +1,47 @@
+{
+  "control_id": "CTL-010",
+  "risk_id": "R-010",
+  "test_id": "TST-010",
+  "owner": "Head of Security Operations",
+  "environment": "simulation",
+  "assessment_method": "automated subset",
+  "assessment_as_of": "2026-01-15T12:00:00Z",
+  "executed_at": "2026-12-26T05:04:29.770483+00:00",
+  "commit_sha": "local",
+  "run_id": "local",
+  "run_attempt": "local",
+  "execution_identity": "local",
+  "source": "SIEM and incident case management",
+  "source_sha256": "f7479aab09d1f9fc91d2e6af3a7370c4620423ec03530e75ac2eddbc68a90f36",
+  "policy_sha256": "212b71d7cd3a09cb31d5bb8471623e425056d05bf48c8602d1e7df339727f643",
+  "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+  "target_percent": 100,
+  "status": "PASS",
+  "observed_percent": 100.0,
+  "population": 2,
+  "findings": [],
+  "errors": [],
+  "source_collected_at": "2026-01-15T10:00:00Z",
+  "mapping": {
+    "control_id": "CTL-010",
+    "nist_800_53_rev5": [
+      "AU-2",
+      "AU-6",
+      "SI-4",
+      "IR-4",
+      "IR-6",
+      "IR-8"
+    ],
+    "iso_27001_2022_annex_a": [
+      "A.8.15",
+      "A.8.16",
+      "A.5.24",
+      "A.5.25",
+      "A.5.26",
+      "A.5.27",
+      "A.5.28"
+    ],
+    "additional_alignment": "NIST CSF Detect, Respond, Recover",
+    "qualification": "Representative; validate applicability and test scope"
+  }
+}

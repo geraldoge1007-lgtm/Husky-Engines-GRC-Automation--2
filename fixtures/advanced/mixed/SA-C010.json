@@ -1,0 +1,24 @@
+{
+  "environment": "simulation",
+  "source": "Synthetic normalized adapter claims; no live system",
+  "control_id": "SA-C010",
+  "collected_at": "2026-01-15T10:00:00Z",
+  "complete": true,
+  "expected_count": 2,
+  "records": [
+    {
+      "asset_id": "SA-C010-demo-1",
+      "logging_coverage": true,
+      "telemetry_current": true,
+      "detection_validated": true,
+      "response_target_met": false
+    },
+    {
+      "asset_id": "SA-C010-demo-2",
+      "logging_coverage": true,
+      "telemetry_current": true,
+      "detection_validated": true,
+      "response_target_met": true
+    }
+  ]
+}

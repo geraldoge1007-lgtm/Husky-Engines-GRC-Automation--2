@@ -1,0 +1,336 @@
+status: Preliminary case-study risk inputs; safety flags conservatively proposed pending
+  review
+risks:
+- risk_id: R-001
+  title: Autonomous vehicle cybersecurity
+  risk_owner: Head of Vehicle Engineering
+  category: Autonomous vehicle cybersecurity
+  business_process: Vehicle gateways
+  affected_assets:
+  - Vehicle gateways
+  cause: Weak segmentation, authentication or integrity protection
+  event: Safety-critical functions compromised
+  business_impact: Collision, harm, interruption and liability
+  likelihood: 4
+  impact: 5
+  catastrophic_safety_flag: true
+  current_residual_risk: null
+  target_residual_risk: 5
+  treatment: Mitigate
+  control_id: CTL-001
+  control_owner: Head of Vehicle Engineering
+  existing_controls: Unverified
+  effectiveness: Not assessed
+  actions:
+  - Validate scope
+  - Implement control
+  - Independently retest
+  resources: Subject to approved tooling plan
+  completion_date: null
+  review_date: null
+  status: Preliminary
+  acceptance_authority: Authorized risk owner / executive committee as applicable
+  exception_refs: []
+  closure_evidence: null
+  evidence_refs:
+  - Case study pp. 8, 21–22
+- risk_id: R-002
+  title: AI model safety and integrity
+  risk_owner: Head of AI Engineering
+  category: AI model safety and integrity
+  business_process: Model registry
+  affected_assets:
+  - Model registry
+  cause: Inadequate model/data validation and change approval
+  event: Unsafe model deployed
+  business_impact: Physical harm, recalls and liability
+  likelihood: 4
+  impact: 5
+  catastrophic_safety_flag: true
+  current_residual_risk: null
+  target_residual_risk: 5
+  treatment: Mitigate
+  control_id: CTL-002
+  control_owner: Head of AI Engineering
+  existing_controls: Unverified
+  effectiveness: Not assessed
+  actions:
+  - Validate scope
+  - Implement control
+  - Independently retest
+  resources: Subject to approved tooling plan
+  completion_date: null
+  review_date: null
+  status: Preliminary
+  acceptance_authority: Authorized risk owner / executive committee as applicable
+  exception_refs:
+  - EXC-002
+  closure_evidence: null
+  evidence_refs:
+  - Case study pp. 9, 21–22
+- risk_id: R-003
+  title: Identity and privileged access
+  risk_owner: CIO/CTO
+  category: Identity and privileged access
+  business_process: Privileged human accounts
+  affected_assets:
+  - Privileged human accounts
+  cause: Weak MFA, PAM or access reviews
+  event: Unauthorized elevated access
+  business_impact: Data compromise and unauthorized changes
+  likelihood: 4
+  impact: 5
+  catastrophic_safety_flag: true
+  current_residual_risk: null
+  target_residual_risk: 5
+  treatment: Mitigate
+  control_id: CTL-003
+  control_owner: Head of IAM
+  existing_controls: Unverified
+  effectiveness: Not assessed
+  actions:
+  - Validate scope
+  - Implement control
+  - Independently retest
+  resources: Subject to approved tooling plan
+  completion_date: null
+  review_date: null
+  status: Preliminary
+  acceptance_authority: Authorized risk owner / executive committee as applicable
+  exception_refs: []
+  closure_evidence: null
+  evidence_refs:
+  - Case study pp. 10, 21–22
+- risk_id: R-004
+  title: Data privacy and protection
+  risk_owner: Privacy executive
+  category: Data privacy and protection
+  business_process: Sensitive data stores
+  affected_assets:
+  - Sensitive data stores
+  cause: Insufficient classification, encryption and retention governance
+  event: Sensitive data disclosed or unlawfully processed
+  business_impact: Privacy harm and legal exposure
+  likelihood: 4
+  impact: 4
+  catastrophic_safety_flag: false
+  current_residual_risk: null
+  target_residual_risk: 8
+  treatment: Mitigate
+  control_id: CTL-004
+  control_owner: Head of Privacy
+  existing_controls: Unverified
+  effectiveness: Not assessed
+  actions:
+  - Validate scope
+  - Implement control
+  - Independently retest
+  resources: Subject to approved tooling plan
+  completion_date: null
+  review_date: null
+  status: Preliminary
+  acceptance_authority: Authorized risk owner / executive committee as applicable
+  exception_refs: []
+  closure_evidence: null
+  evidence_refs:
+  - Case study pp. 11, 21–22
+- risk_id: R-005
+  title: Government contract compliance
+  risk_owner: Head of Contracts
+  category: Government contract compliance
+  business_process: Approved obligation register
+  affected_assets:
+  - Approved obligation register
+  cause: Unmapped or misunderstood contract clauses
+  event: Failure to fulfill applicable obligations
+  business_impact: Contract loss, penalties and reputational harm
+  likelihood: 3
+  impact: 5
+  catastrophic_safety_flag: false
+  current_residual_risk: null
+  target_residual_risk: 5
+  treatment: Mitigate
+  control_id: CTL-005
+  control_owner: Head of Compliance
+  existing_controls: Unverified
+  effectiveness: Not assessed
+  actions:
+  - Validate scope
+  - Implement control
+  - Independently retest
+  resources: Subject to approved tooling plan
+  completion_date: null
+  review_date: null
+  status: Preliminary
+  acceptance_authority: Authorized risk owner / executive committee as applicable
+  exception_refs: []
+  closure_evidence: null
+  evidence_refs:
+  - Case study pp. 12, 21–22
+- risk_id: R-006
+  title: Software supply chain security
+  risk_owner: CTO
+  category: Software supply chain security
+  business_process: Build artifacts
+  affected_assets:
+  - Build artifacts
+  cause: Weak dependency and provenance verification
+  event: Compromised build promoted
+  business_impact: Fleet-wide compromise and disruption
+  likelihood: 4
+  impact: 5
+  catastrophic_safety_flag: true
+  current_residual_risk: null
+  target_residual_risk: 5
+  treatment: Mitigate
+  control_id: CTL-006
+  control_owner: Head of DevSecOps
+  existing_controls: Unverified
+  effectiveness: Not assessed
+  actions:
+  - Validate scope
+  - Implement control
+  - Independently retest
+  resources: Subject to approved tooling plan
+  completion_date: null
+  review_date: null
+  status: Preliminary
+  acceptance_authority: Authorized risk owner / executive committee as applicable
+  exception_refs: []
+  closure_evidence: null
+  evidence_refs:
+  - Case study pp. 13, 21–22
+- risk_id: R-007
+  title: Vulnerability and configuration management
+  risk_owner: CIO/CTO
+  category: Vulnerability and configuration management
+  business_process: Critical findings and assets
+  affected_assets:
+  - Critical findings and assets
+  cause: Inadequate discovery, patching and secure baselines
+  event: Known weaknesses exploited
+  business_impact: Ransomware, data loss and outage
+  likelihood: 4
+  impact: 4
+  catastrophic_safety_flag: false
+  current_residual_risk: null
+  target_residual_risk: 8
+  treatment: Mitigate
+  control_id: CTL-007
+  control_owner: Head of Security Engineering
+  existing_controls: Unverified
+  effectiveness: Not assessed
+  actions:
+  - Validate scope
+  - Implement control
+  - Independently retest
+  resources: Subject to approved tooling plan
+  completion_date: null
+  review_date: null
+  status: Preliminary
+  acceptance_authority: Authorized risk owner / executive committee as applicable
+  exception_refs:
+  - EXC-001
+  closure_evidence: null
+  evidence_refs:
+  - Case study pp. 14, 21–22
+- risk_id: R-008
+  title: Third-party cybersecurity
+  risk_owner: Head of Procurement
+  category: Third-party cybersecurity
+  business_process: Critical suppliers
+  affected_assets:
+  - Critical suppliers
+  cause: Insufficient supplier assessments and clauses
+  event: Supplier compromise or failure
+  business_impact: Data exposure and service interruption
+  likelihood: 3
+  impact: 4
+  catastrophic_safety_flag: false
+  current_residual_risk: null
+  target_residual_risk: 8
+  treatment: Mitigate
+  control_id: CTL-008
+  control_owner: Head of Procurement
+  existing_controls: Unverified
+  effectiveness: Not assessed
+  actions:
+  - Validate scope
+  - Implement control
+  - Independently retest
+  resources: Subject to approved tooling plan
+  completion_date: null
+  review_date: null
+  status: Preliminary
+  acceptance_authority: Authorized risk owner / executive committee as applicable
+  exception_refs:
+  - EXC-003
+  closure_evidence: null
+  evidence_refs:
+  - Case study pp. 15, 21–22
+- risk_id: R-009
+  title: Operational resilience
+  risk_owner: COO
+  category: Operational resilience
+  business_process: Critical services
+  affected_assets:
+  - Critical services
+  cause: Untested recovery and inadequate redundancy
+  event: Critical services unavailable
+  business_impact: Disrupted freight and medical deliveries
+  likelihood: 4
+  impact: 5
+  catastrophic_safety_flag: true
+  current_residual_risk: null
+  target_residual_risk: 10
+  treatment: Mitigate
+  control_id: CTL-009
+  control_owner: Head of Business Continuity
+  existing_controls: Unverified
+  effectiveness: Not assessed
+  actions:
+  - Validate scope
+  - Implement control
+  - Independently retest
+  resources: Subject to approved tooling plan
+  completion_date: null
+  review_date: null
+  status: Preliminary
+  acceptance_authority: Authorized risk owner / executive committee as applicable
+  exception_refs: []
+  closure_evidence: null
+  evidence_refs:
+  - Case study pp. 16, 21–22
+- risk_id: R-010
+  title: Security monitoring and incident response
+  risk_owner: CISO
+  category: Security monitoring and incident response
+  business_process: Critical log sources
+  affected_assets:
+  - Critical log sources
+  cause: Missing telemetry, detections or tested response
+  event: Incidents undetected or uncontained
+  business_impact: Extended compromise and operational loss
+  likelihood: 4
+  impact: 4
+  catastrophic_safety_flag: false
+  current_residual_risk: null
+  target_residual_risk: 8
+  treatment: Mitigate
+  control_id: CTL-010
+  control_owner: Head of Security Operations
+  existing_controls: Unverified
+  effectiveness: Not assessed
+  actions:
+  - Validate scope
+  - Implement control
+  - Independently retest
+  resources: Subject to approved tooling plan
+  completion_date: null
+  review_date: null
+  status: Preliminary
+  acceptance_authority: Authorized risk owner / executive committee as applicable
+  exception_refs: []
+  closure_evidence: null
+  evidence_refs:
+  - Case study pp. 17, 21–22

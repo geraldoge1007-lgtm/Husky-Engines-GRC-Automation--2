@@ -1,0 +1,10 @@
+{
+  "model_id": "husky-driving-model",
+  "model_version": "2.4.0",
+  "dataset_lineage_verified": true,
+  "safety_tests_passed": false,
+  "security_tests_passed": true,
+  "independent_approval": true,
+  "rollback_plan_verified": true,
+  "artifact_signature_verified": true
+}

@@ -1,0 +1,40 @@
+{
+  "control_id": "CTL-007",
+  "risk_id": "R-007",
+  "test_id": "TST-007",
+  "owner": "Head of Security Engineering",
+  "environment": "simulation",
+  "assessment_method": "automated subset",
+  "assessment_as_of": "2026-01-15T12:00:00Z",
+  "executed_at": "2026-12-26T05:04:29.769963+00:00",
+  "commit_sha": "local",
+  "run_id": "local",
+  "run_attempt": "local",
+  "execution_identity": "local",
+  "source": "Scanner and asset inventory",
+  "source_sha256": "d56d01f0af731bcb6dc83b9d4243f78456347fd9ed22e31d1235c7de0d47ac27",
+  "policy_sha256": "88c2ff95b86ec9739c7a8717754841588a935d42b35e7b46f1be953009211f92",
+  "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+  "target_percent": 100,
+  "status": "PASS",
+  "observed_percent": 100.0,
+  "population": 2,
+  "findings": [],
+  "errors": [],
+  "source_collected_at": "2026-01-15T10:00:00Z",
+  "mapping": {
+    "control_id": "CTL-007",
+    "nist_800_53_rev5": [
+      "RA-5",
+      "SI-2",
+      "CM-2",
+      "CM-6"
+    ],
+    "iso_27001_2022_annex_a": [
+      "A.8.8",
+      "A.8.9"
+    ],
+    "additional_alignment": "CIS Controls 4 and 7",
+    "qualification": "Representative; validate applicability and test scope"
+  }
+}

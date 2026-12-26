@@ -1,0 +1,28 @@
+budget_usd:
+  vehicle_safety: 35000
+  ai_governance: 25000
+  siem: 25000
+  devsecops: 20000
+  iam: 15000
+  vulnerability: 12000
+  grc_evidence: 8000
+  contingency: 10000
+additional_hires: 1
+milestones:
+- days: 1–30
+  deliverables:
+  - Scope and risk register
+  - Control mapping
+  - Urgent safeguards
+- days: 31–60
+  deliverables:
+  - AI release gates
+  - IAM and software controls
+  - Evidence collectors
+  - Initial tests
+- days: 61–90
+  deliverables:
+  - Independent retests
+  - Continuous monitoring
+  - Residual-risk review
+  - Audit package

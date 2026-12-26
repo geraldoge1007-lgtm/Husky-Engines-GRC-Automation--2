@@ -1,0 +1,27 @@
+scope: fictional Husky Engines and Box-aligned enterprise SaaS; not Box internal systems
+evidence_modes:
+  simulation: Synthetic complete and deliberately mixed claim populations
+  normalized-export: Unverified external normalized claims, no production reliance
+  live_sandbox: Optional existing GCP read-only adapter, not executed
+  manual: Owner and independent reviewer approval, legal applicability, risk acceptance and closure
+controls:
+  CTL-001: PKI and isolated vehicle lab; source-specific adapter not implemented
+  CTL-002: Existing Rego and advanced digest-bound simulation; actual signatures and safety evaluations pending
+  CTL-003: IAM/PAM normalized HTTPS export contract; provider-specific adapter pending
+  CTL-004: KMS/inventory normalized export; provider-specific adapter pending
+  CTL-005: Contract register normalized export and manual legal review
+  CTL-006: CI scanners and normalized provenance export; hosted execution pending
+  CTL-007: Scanner population export and local timestamp/SLA helper; provider-specific adapter pending
+  CTL-008: Procurement export and manual review
+  CTL-009: Recovery platform export and manual business-approved RTO/RPO verification
+  CTL-010: SIEM export and independently exercised incident response
+  SA-C001: Local tenant check helper; real API/database/search integration pending
+  SA-C002: Existing GCP metadata/direct IAM collector and storage check helper; inherited IAM and inventory pending
+  SA-C003: IAM population export; WIF design untested, effective permissions pending
+  SA-C004: Retention and hold export; source integration and manual approval pending
+  SA-C005: Vertex listing only; local digest/evaluation checks, real attestation and inference validation pending
+  SA-C006: Actual scanner workflow templates; hosted runs and signed release gate pending
+  SA-C007: Local vulnerability timestamp helper; scanner integration pending
+  SA-C008: Supplier and obligation export; legal review pending
+  SA-C009: Recovery export; actual failover exercise pending
+  SA-C010: Cloud logging/SIEM export; source-specific collection and response exercises pending

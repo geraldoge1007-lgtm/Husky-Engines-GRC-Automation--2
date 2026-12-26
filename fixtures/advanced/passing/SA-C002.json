@@ -1,0 +1,26 @@
+{
+  "environment": "simulation",
+  "source": "Synthetic normalized adapter claims; no live system",
+  "control_id": "SA-C002",
+  "collected_at": "2026-01-15T10:00:00Z",
+  "complete": true,
+  "expected_count": 2,
+  "records": [
+    {
+      "asset_id": "SA-C002-demo-1",
+      "public_access_prevention": true,
+      "uniform_access": true,
+      "approved_region": true,
+      "kms_policy_met": true,
+      "no_public_principal": true
+    },
+    {
+      "asset_id": "SA-C002-demo-2",
+      "public_access_prevention": true,
+      "uniform_access": true,
+      "approved_region": true,
+      "kms_policy_met": true,
+      "no_public_principal": true
+    }
+  ]
+}

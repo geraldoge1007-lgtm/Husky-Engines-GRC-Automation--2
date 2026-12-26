@@ -1,0 +1,11 @@
+Risk,Control,Test,Owner,Status,Coverage %,Evidence,Framework mappings
+R-001,CTL-001,TST-001,Head of Vehicle Engineering,ERROR,,CTL-001.json,SC-7; SC-8; SI-7; A.8.20; A.8.22; A.8.24
+R-002,CTL-002,TST-002,Head of AI Engineering,PASS,100.0,CTL-002.json,RA-3; SA-11; CA-7; A.8.25; A.8.29; A.8.32
+R-003,CTL-003,TST-003,Head of IAM,FAIL,50.0,CTL-003.json,AC-2; AC-3; AC-6; IA-2; A.5.15; A.5.16; A.5.17; A.5.18; A.8.2; A.8.5
+R-004,CTL-004,TST-004,Head of Privacy,ERROR,,CTL-004.json,SC-28; PT-2; PT-3; SI-12; A.5.31; A.5.34; A.8.24
+R-005,CTL-005,TST-005,Head of Compliance,PASS,100.0,CTL-005.json,PL-2; CA-2; CA-5; A.5.31; A.5.35; A.5.36
+R-006,CTL-006,TST-006,Head of DevSecOps,PASS,100.0,CTL-006.json,SA-10; SA-11; SR-4; SR-11; SI-7; A.8.25; A.8.28; A.8.29; A.8.32
+R-007,CTL-007,TST-007,Head of Security Engineering,FAIL,50.0,CTL-007.json,RA-5; SI-2; CM-2; CM-6; A.8.8; A.8.9
+R-008,CTL-008,TST-008,Head of Procurement,FAIL,50.0,CTL-008.json,SR-3; SR-5; SR-6; SA-9; A.5.19; A.5.20; A.5.21; A.5.22; A.5.23
+R-009,CTL-009,TST-009,Head of Business Continuity,FAIL,50.0,CTL-009.json,CP-2; CP-4; CP-9; CP-10; A.5.29; A.5.30; A.8.13; A.8.14
+R-010,CTL-010,TST-010,Head of Security Operations,FAIL,50.0,CTL-010.json,AU-2; AU-6; SI-4; IR-4; IR-6; IR-8; A.8.15; A.8.16; A.5.24; A.5.25; A.5.26; A.5.27; A.5.28

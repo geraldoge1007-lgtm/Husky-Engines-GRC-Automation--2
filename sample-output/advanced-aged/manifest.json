@@ -1,0 +1,14 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "audit-matrix.csv": "617f1ec7926645da21434006a47a744e42d3ae27244679494e15f18ecf4db1f8",
+    "control-results.json": "2d6072fc984a981a4ba4a73d38db2b12ca96fca4ba55ffc0617edef42844ef07",
+    "dashboard.html": "1a0a081c3cca4c84f6ba7dcc3cc9b10d1b68452e44a26da59ce36562582c02f4",
+    "exceptions.json": "357cc76b51b187594d49a5d45116691e1e47419033778f2f40e2da05318986e1",
+    "findings.json": "23d382642c0f88bce1d52627ddf0b2b83e9e6960084252c5c763bc63ea3c03ed",
+    "issue-preview.json": "57864bfbfd8fcbf352e430d22ab94ec513e99842d8d460a463192f5b2cbd182a",
+    "metadata.json": "3bccdeb366e0ccbda4d25c2b17908a61fae0bcb9830138c5a0370b4be525f2b4",
+    "sla-ledger.json": "f8d9893587b77add4387d71faa072a491ed2f41e48c7cf6d6a3bb52b9979338a"
+  },
+  "limitation": "Integrity only; store/sign manifest independently"
+}

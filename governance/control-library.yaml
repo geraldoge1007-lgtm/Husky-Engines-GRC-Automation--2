@@ -1,0 +1,253 @@
+status: Proposed; checks cover a subset of full control effectiveness
+controls:
+- control_id: CTL-001
+  risk_id: R-001
+  title: Vehicle cybersecurity and communications security
+  owner: Head of Vehicle Engineering
+  scope: Vehicle gateways
+  objective: Mitigate autonomous vehicle cybersecurity
+  statement: All in-scope vehicle gateways must meet approved requirements represented
+    by these checks.
+  frequency: Daily / release
+  source: PKI and isolated vehicle test platform
+  test_id: TST-001
+  checks:
+  - certificate_valid
+  - segmentation_verified
+  - signed_update_verified
+  target_percent: 100
+  max_snapshot_age_hours: 48
+  release_gate: true
+  failure_response: Block promotion and escalate to safety/engineering
+  manual_assurance: Owner interview, scope validation and independent examination/test
+    required
+  implementation: Authenticated PKI and isolated vehicle test platform export, normalized
+    evaluation and protected evidence
+  evidence: CTL-001.json
+- control_id: CTL-002
+  risk_id: R-002
+  title: AI model governance and safety assurance
+  owner: Head of AI Engineering
+  scope: Model registry
+  objective: Mitigate ai model safety and integrity
+  statement: All in-scope model registry must meet approved requirements represented
+    by these checks.
+  frequency: Every release / continuous
+  source: Model registry and independent safety validation
+  test_id: TST-002
+  checks:
+  - dataset_lineage_verified
+  - safety_tests_passed
+  - security_tests_passed
+  - independent_approval
+  - rollback_plan_verified
+  - artifact_signature_verified
+  target_percent: 100
+  max_snapshot_age_hours: 48
+  release_gate: true
+  failure_response: Block promotion and escalate to safety/engineering
+  manual_assurance: Owner interview, scope validation and independent examination/test
+    required
+  implementation: Authenticated Model registry and independent safety validation export,
+    normalized evaluation and protected evidence
+  evidence: CTL-002.json
+- control_id: CTL-003
+  risk_id: R-003
+  title: Identity and privileged access management
+  owner: Head of IAM
+  scope: Privileged human accounts
+  objective: Mitigate identity and privileged access
+  statement: All in-scope privileged human accounts must meet approved requirements
+    represented by these checks.
+  frequency: Daily / quarterly review
+  source: IAM and PAM
+  test_id: TST-003
+  checks:
+  - mfa_enforced
+  - least_privilege_verified
+  - access_review_current
+  - authorization_verified
+  target_percent: 100
+  max_snapshot_age_hours: 48
+  release_gate: false
+  failure_response: Open corrective action; notify control owner; independently retest
+  manual_assurance: Owner interview, scope validation and independent examination/test
+    required
+  implementation: Authenticated IAM and PAM export, normalized evaluation and protected
+    evidence
+  evidence: CTL-003.json
+- control_id: CTL-004
+  risk_id: R-004
+  title: Data protection and privacy governance
+  owner: Head of Privacy
+  scope: Sensitive data stores
+  objective: Mitigate data privacy and protection
+  statement: All in-scope sensitive data stores must meet approved requirements represented
+    by these checks.
+  frequency: Daily / periodic
+  source: Cloud inventory and privacy register
+  test_id: TST-004
+  checks:
+  - classified
+  - encryption_verified
+  - access_restricted
+  - retention_approved
+  target_percent: 100
+  max_snapshot_age_hours: 48
+  release_gate: false
+  failure_response: Open corrective action; notify control owner; independently retest
+  manual_assurance: Owner interview, scope validation and independent examination/test
+    required
+  implementation: Authenticated Cloud inventory and privacy register export, normalized
+    evaluation and protected evidence
+  evidence: CTL-004.json
+- control_id: CTL-005
+  risk_id: R-005
+  title: Regulatory and contractual compliance management
+  owner: Head of Compliance
+  scope: Approved obligation register
+  objective: Mitigate government contract compliance
+  statement: All in-scope approved obligation register must meet approved requirements
+    represented by these checks.
+  frequency: Daily / intake / quarterly
+  source: Approved obligations register
+  test_id: TST-005
+  checks:
+  - owner_assigned
+  - control_mapped
+  - disposition_approved
+  - evidence_current
+  target_percent: 100
+  max_snapshot_age_hours: 48
+  release_gate: false
+  failure_response: Open corrective action; notify control owner; independently retest
+  manual_assurance: Owner interview, scope validation and independent examination/test
+    required
+  implementation: Authenticated Approved obligations register export, normalized evaluation
+    and protected evidence
+  evidence: CTL-005.json
+- control_id: CTL-006
+  risk_id: R-006
+  title: Secure SDLC and software supply chain security
+  owner: Head of DevSecOps
+  scope: Build artifacts
+  objective: Mitigate software supply chain security
+  statement: All in-scope build artifacts must meet approved requirements represented
+    by these checks.
+  frequency: Every build / release
+  source: CI/CD and artifact registry
+  test_id: TST-006
+  checks:
+  - sast_passed
+  - sca_passed
+  - secret_scan_passed
+  - sbom_present
+  - signature_verified
+  - release_approved
+  target_percent: 100
+  max_snapshot_age_hours: 48
+  release_gate: true
+  failure_response: Block promotion and escalate to safety/engineering
+  manual_assurance: Owner interview, scope validation and independent examination/test
+    required
+  implementation: Authenticated CI/CD and artifact registry export, normalized evaluation
+    and protected evidence
+  evidence: CTL-006.json
+- control_id: CTL-007
+  risk_id: R-007
+  title: Vulnerability and configuration management
+  owner: Head of Security Engineering
+  scope: Critical findings and assets
+  objective: Mitigate vulnerability and configuration management
+  statement: All in-scope critical findings and assets must meet approved requirements
+    represented by these checks.
+  frequency: Daily / continuous
+  source: Scanner and asset inventory
+  test_id: TST-007
+  checks:
+  - baseline_verified
+  - within_sla
+  target_percent: 100
+  max_snapshot_age_hours: 48
+  release_gate: false
+  failure_response: Open corrective action; notify control owner; independently retest
+  manual_assurance: Owner interview, scope validation and independent examination/test
+    required
+  implementation: Authenticated Scanner and asset inventory export, normalized evaluation
+    and protected evidence
+  evidence: CTL-007.json
+- control_id: CTL-008
+  risk_id: R-008
+  title: Third-party cybersecurity risk management
+  owner: Head of Procurement
+  scope: Critical suppliers
+  objective: Mitigate third-party cybersecurity
+  statement: All in-scope critical suppliers must meet approved requirements represented
+    by these checks.
+  frequency: Daily / onboarding / annual
+  source: Vendor risk register
+  test_id: TST-008
+  checks:
+  - assessment_approved
+  - security_clauses_reviewed
+  - treatment_documented
+  - assessment_current
+  target_percent: 100
+  max_snapshot_age_hours: 48
+  release_gate: false
+  failure_response: Open corrective action; notify control owner; independently retest
+  manual_assurance: Owner interview, scope validation and independent examination/test
+    required
+  implementation: Authenticated Vendor risk register export, normalized evaluation
+    and protected evidence
+  evidence: CTL-008.json
+- control_id: CTL-009
+  risk_id: R-009
+  title: Business continuity and disaster recovery
+  owner: Head of Business Continuity
+  scope: Critical services
+  objective: Mitigate operational resilience
+  statement: All in-scope critical services must meet approved requirements represented
+    by these checks.
+  frequency: Daily / periodic exercises
+  source: Backup and recovery platform
+  test_id: TST-009
+  checks:
+  - bia_approved
+  - backup_current
+  - restore_test_current
+  - rto_met
+  - rpo_met
+  target_percent: 100
+  max_snapshot_age_hours: 48
+  release_gate: false
+  failure_response: Open corrective action; notify control owner; independently retest
+  manual_assurance: Owner interview, scope validation and independent examination/test
+    required
+  implementation: Authenticated Backup and recovery platform export, normalized evaluation
+    and protected evidence
+  evidence: CTL-009.json
+- control_id: CTL-010
+  risk_id: R-010
+  title: Security monitoring and incident response
+  owner: Head of Security Operations
+  scope: Critical log sources
+  objective: Mitigate security monitoring and incident response
+  statement: All in-scope critical log sources must meet approved requirements represented
+    by these checks.
+  frequency: Continuous in SIEM / daily snapshot
+  source: SIEM and incident case management
+  test_id: TST-010
+  checks:
+  - telemetry_current
+  - detection_validated
+  - response_target_met
+  target_percent: 100
+  max_snapshot_age_hours: 48
+  release_gate: false
+  failure_response: Open corrective action; notify control owner; independently retest
+  manual_assurance: Owner interview, scope validation and independent examination/test
+    required
+  implementation: Authenticated SIEM and incident case management export, normalized
+    evaluation and protected evidence
+  evidence: CTL-010.json

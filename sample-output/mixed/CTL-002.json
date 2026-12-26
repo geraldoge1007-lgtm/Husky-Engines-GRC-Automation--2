@@ -1,0 +1,40 @@
+{
+  "control_id": "CTL-002",
+  "risk_id": "R-002",
+  "test_id": "TST-002",
+  "owner": "Head of AI Engineering",
+  "environment": "simulation",
+  "assessment_method": "automated subset",
+  "assessment_as_of": "2026-01-15T12:00:00Z",
+  "executed_at": "2026-12-26T05:04:29.609172+00:00",
+  "commit_sha": "local",
+  "run_id": "local",
+  "run_attempt": "local",
+  "execution_identity": "local",
+  "source": "Model registry and independent safety validation",
+  "source_sha256": "9868f81c0137fb350305af62b7b4bb71b78f3af667cc3c866dc07118cdaaf58e",
+  "policy_sha256": "2b9efd06b949ebe71fe0300bb17b61e5fa072e6cb0c9408e88c242f0cbd659f0",
+  "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+  "target_percent": 100,
+  "status": "PASS",
+  "observed_percent": 100.0,
+  "population": 2,
+  "findings": [],
+  "errors": [],
+  "source_collected_at": "2026-01-15T10:00:00Z",
+  "mapping": {
+    "control_id": "CTL-002",
+    "nist_800_53_rev5": [
+      "RA-3",
+      "SA-11",
+      "CA-7"
+    ],
+    "iso_27001_2022_annex_a": [
+      "A.8.25",
+      "A.8.29",
+      "A.8.32"
+    ],
+    "additional_alignment": "NIST AI RMF; ISO 42001; ISO 21448",
+    "qualification": "Representative; validate applicability and test scope"
+  }
+}

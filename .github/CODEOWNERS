@@ -1,0 +1,6 @@
+# Replace example team names with real GitHub teams with write access, then require reviews.
+# /governance/ @YOUR-ORG/grc
+# /policies/ @YOUR-ORG/grc @YOUR-ORG/ai-safety
+# /.github/workflows/ @YOUR-ORG/devsecops
+# /grc/ @YOUR-ORG/grc-engineering
+# /infrastructure/ @YOUR-ORG/cloud-security

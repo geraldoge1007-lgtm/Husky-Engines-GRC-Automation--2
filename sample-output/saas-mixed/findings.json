@@ -1,0 +1,26 @@
+[
+  {
+    "finding_id": "SA-FND-002",
+    "control_id": "SA-C002",
+    "risk_id": "SA-R002",
+    "owner": "Cloud Security",
+    "status": "Open",
+    "failed_checks": [
+      "Public access prevention not explicitly enforced"
+    ],
+    "target_days": 7,
+    "retest_required": true
+  },
+  {
+    "finding_id": "SA-FND-005",
+    "control_id": "SA-C005",
+    "risk_id": "SA-R005",
+    "owner": "AI Security",
+    "status": "Open",
+    "failed_checks": [
+      "Approval missing"
+    ],
+    "target_days": 7,
+    "retest_required": true
+  }
+]

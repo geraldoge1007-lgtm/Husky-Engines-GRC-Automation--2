@@ -1,0 +1,22 @@
+{
+  "environment": "simulation",
+  "source": "Synthetic normalized adapter claims; no live system",
+  "control_id": "CTL-010",
+  "collected_at": "2026-01-15T10:00:00Z",
+  "complete": true,
+  "expected_count": 2,
+  "records": [
+    {
+      "asset_id": "CTL-010-demo-1",
+      "telemetry_current": true,
+      "detection_validated": true,
+      "response_target_met": true
+    },
+    {
+      "asset_id": "CTL-010-demo-2",
+      "telemetry_current": true,
+      "detection_validated": true,
+      "response_target_met": true
+    }
+  ]
+}

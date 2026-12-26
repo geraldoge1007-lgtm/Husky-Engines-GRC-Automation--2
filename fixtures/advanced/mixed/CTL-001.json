@@ -1,0 +1,22 @@
+{
+  "environment": "simulation",
+  "source": "Synthetic normalized adapter claims; no live system",
+  "control_id": "CTL-001",
+  "collected_at": "2026-01-15T10:00:00Z",
+  "complete": true,
+  "expected_count": 2,
+  "records": [
+    {
+      "asset_id": "CTL-001-demo-1",
+      "certificate_valid": true,
+      "segmentation_verified": true,
+      "signed_update_verified": true
+    },
+    {
+      "asset_id": "CTL-001-demo-2",
+      "certificate_valid": true,
+      "segmentation_verified": true,
+      "signed_update_verified": true
+    }
+  ]
+}

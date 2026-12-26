@@ -1,0 +1,26 @@
+{
+  "environment": "simulation",
+  "source": "Synthetic normalized adapter claims; no live system",
+  "control_id": "SA-C009",
+  "collected_at": "2026-01-15T10:00:00Z",
+  "complete": true,
+  "expected_count": 2,
+  "records": [
+    {
+      "asset_id": "SA-C009-demo-1",
+      "backup_coverage": true,
+      "restore_test_current": true,
+      "failover_test_current": true,
+      "rto_met": true,
+      "rpo_met": true
+    },
+    {
+      "asset_id": "SA-C009-demo-2",
+      "backup_coverage": true,
+      "restore_test_current": true,
+      "failover_test_current": true,
+      "rto_met": true,
+      "rpo_met": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "control_id": "CTL-008",
+  "risk_id": "R-008",
+  "test_id": "TST-008",
+  "owner": "Head of Procurement",
+  "environment": "simulation",
+  "assessment_method": "automated subset",
+  "assessment_as_of": "2026-01-15T12:00:00Z",
+  "executed_at": "2026-12-26T05:04:29.610378+00:00",
+  "commit_sha": "local",
+  "run_id": "local",
+  "run_attempt": "local",
+  "execution_identity": "local",
+  "source": "Vendor risk register",
+  "source_sha256": "ec595b3ced20ab4e912d505da1937bc524af3a4b0381ad6a8cfc2dc3de8071de",
+  "policy_sha256": "8c5ecb90b0d6b1f353966d364495d3067fe59cf1611be74740b88c12519c5d6a",
+  "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+  "target_percent": 100,
+  "status": "FAIL",
+  "observed_percent": 50.0,
+  "population": 2,
+  "findings": [
+    {
+      "finding_id": "FND-008-c43f1522d4b0",
+      "asset_id": "demo-008-2",
+      "failed_checks": [
+        "assessment_approved"
+      ]
+    }
+  ],
+  "errors": [],
+  "source_collected_at": "2026-01-15T10:00:00Z",
+  "mapping": {
+    "control_id": "CTL-008",
+    "nist_800_53_rev5": [
+      "SR-3",
+      "SR-5",
+      "SR-6",
+      "SA-9"
+    ],
+    "iso_27001_2022_annex_a": [
+      "A.5.19",
+      "A.5.20",
+      "A.5.21",
+      "A.5.22",
+      "A.5.23"
+    ],
+    "additional_alignment": "NIST CSF GV.SC",
+    "qualification": "Representative; validate applicability and test scope"
+  }
+}

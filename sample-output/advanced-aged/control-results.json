@@ -1,0 +1,402 @@
+[
+  {
+    "control_id": "CTL-001",
+    "risk_id": "R-001",
+    "test_id": "TST-001",
+    "owner": "Head of Vehicle Engineering",
+    "title": "Vehicle cybersecurity and communications security",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": true,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "e0d456d4375d1c6ed7b9bca8fcc9a7af9c98f9990b8323dbd775b1af82b4f532",
+    "policy_digest": "b19df843a4cb56f3389600cbb4e8e1587af6a5151804476da55f1d0c8ab468d0"
+  },
+  {
+    "control_id": "CTL-002",
+    "risk_id": "R-002",
+    "test_id": "TST-002",
+    "owner": "Head of AI Engineering",
+    "title": "AI model governance and safety assurance",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": true,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "b074c099e1eb6724d918209c0d9b6c93a995687547e1a7ee5670a932950eecae",
+    "policy_digest": "cc07f0eb2d4cd2ece3e0f45e065a8e037b566a60bffdc5fd930f9c0291fd3dcf"
+  },
+  {
+    "control_id": "CTL-003",
+    "risk_id": "R-003",
+    "test_id": "TST-003",
+    "owner": "Head of IAM",
+    "title": "Identity and privileged access management",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "578ef651f3d91a5792d3ad7ec711145ac6eac8b7409c3a8181d4351952523371",
+    "policy_digest": "d3c370abd67519f6c5132be68256839929caa92298b49bd19ec0a745ec33f3af"
+  },
+  {
+    "control_id": "CTL-004",
+    "risk_id": "R-004",
+    "test_id": "TST-004",
+    "owner": "Head of Privacy",
+    "title": "Data protection and privacy governance",
+    "inherent": 16,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "UNASSESSED",
+    "reasons": [
+      "No evidence supplied"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": null,
+    "policy_digest": "f365cf4de031750a28058a160c5afceaf265fcb25276d6c2d6082e17dfd4b542"
+  },
+  {
+    "control_id": "CTL-005",
+    "risk_id": "R-005",
+    "test_id": "TST-005",
+    "owner": "Head of Compliance",
+    "title": "Regulatory and contractual compliance management",
+    "inherent": 15,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "44effbeff0acb8dc05be83e04e69e6af66e0b572ee04cda7b7abf0e8f4b3a8b9",
+    "policy_digest": "7092c9e914f0d31db7a01920382d51102881bf56e2a76435d594ca86bf4d44f4"
+  },
+  {
+    "control_id": "CTL-006",
+    "risk_id": "R-006",
+    "test_id": "TST-006",
+    "owner": "Head of DevSecOps",
+    "title": "Secure SDLC and software supply chain security",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": true,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "4e4e5ec468dfe04265a63fec52b312aac4d4a86a5b13649a5a8adb6cad426975",
+    "policy_digest": "eb6b58079f66e8576ab4c70aabf30675fa66308cb7cb54dbe5f7a596ed22a4a0"
+  },
+  {
+    "control_id": "CTL-007",
+    "risk_id": "R-007",
+    "test_id": "TST-007",
+    "owner": "Head of Security Engineering",
+    "title": "Vulnerability and configuration management",
+    "inherent": 16,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "c6e28cc77d34da71895912e3c808f7d7679ee2a748a3a7a891f7af54ea54360f",
+    "policy_digest": "9a3e18ccfb9f23851cc87c29ccaf8433e05e2d8d3d209b7505256d37d47c3206"
+  },
+  {
+    "control_id": "CTL-008",
+    "risk_id": "R-008",
+    "test_id": "TST-008",
+    "owner": "Head of Procurement",
+    "title": "Third-party cybersecurity risk management",
+    "inherent": 12,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "08a0e121fe960d5f20dbd65e1a6be0c3cf347918e7c89281dc88b904c3bb2f17",
+    "policy_digest": "dcbbe3d9170f88f8c6312c61f2859ccbb7c3fc876882b8d6bd2648fe0b4ef214"
+  },
+  {
+    "control_id": "CTL-009",
+    "risk_id": "R-009",
+    "test_id": "TST-009",
+    "owner": "Head of Business Continuity",
+    "title": "Business continuity and disaster recovery",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "UNASSESSED",
+    "reasons": [
+      "No evidence supplied"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": null,
+    "policy_digest": "1d3884073f72d27903fc3fd66f94418d1a33d80b584238a7feff485fb0350e2d"
+  },
+  {
+    "control_id": "CTL-010",
+    "risk_id": "R-010",
+    "test_id": "TST-010",
+    "owner": "Head of Security Operations",
+    "title": "Security monitoring and incident response",
+    "inherent": 16,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "5d1aadf40aaa7f2c0ea88a4169d9b9fe908f0fdcecc5afe0b9072071ff920586",
+    "policy_digest": "ce57811c5b4c8b89adee06d365bf480856c1a279abebd5c05d51bbc11429b83a"
+  },
+  {
+    "control_id": "SA-C001",
+    "risk_id": "SA-R001",
+    "test_id": "SA-T001",
+    "owner": "Application Security",
+    "title": "Tenant isolation",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": true,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "af23461047ef980f6d01ea6d8869fa2b12475346e46ae1c1ad09e8d44c047c49",
+    "policy_digest": "233e4bf3d4da396b3ffe0d9eb57524b679a5a1a5aef5318239a5f014c58493bd"
+  },
+  {
+    "control_id": "SA-C002",
+    "risk_id": "SA-R002",
+    "test_id": "SA-T002",
+    "owner": "Cloud Security",
+    "title": "GCP storage exposure",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": true,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "b75681acc3f0e1c5eb02ce5ec69eadb59d8aca2fb924e7a9a8f39204063bd540",
+    "policy_digest": "99f191f508a50303b0beb74b3ebdaaea1a5de2050e0f93053c80a62735f1000a"
+  },
+  {
+    "control_id": "SA-C003",
+    "risk_id": "SA-R003",
+    "test_id": "SA-T003",
+    "owner": "IAM",
+    "title": "Privileged identity",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "a2f92195cb598056fcb603032df229f43b7458dbc32a76bac954e7273a96b9e3",
+    "policy_digest": "4e23600d1ea9bb856595a758b02243359f0dfae69a16014cfa29385f662914dd"
+  },
+  {
+    "control_id": "SA-C004",
+    "risk_id": "SA-R004",
+    "test_id": "SA-T004",
+    "owner": "Privacy / Data Governance",
+    "title": "Data lifecycle",
+    "inherent": 16,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "UNASSESSED",
+    "reasons": [
+      "No evidence supplied"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": null,
+    "policy_digest": "401de6d70771fc1faf7d0ae8cf13e06e0f9d6cfa37821342254a0b4eb200f79c"
+  },
+  {
+    "control_id": "SA-C005",
+    "risk_id": "SA-R005",
+    "test_id": "SA-T005",
+    "owner": "AI Security",
+    "title": "AI and RAG access",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": true,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "6cd9c6e1e4203a5b4124f6ebeedac82351328c3d07d0dfcc87f6906994840752",
+    "policy_digest": "c69db576a7e29fea157ab89034fd94dbd8063764cfb589fe7167cbb672e93d6e"
+  },
+  {
+    "control_id": "SA-C006",
+    "risk_id": "SA-R006",
+    "test_id": "SA-T006",
+    "owner": "DevSecOps",
+    "title": "Secure SDLC",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": true,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "8de6c8a974880b727ea192cfbf4804a97e4b7d8d90df72a82e096e41b6911cac",
+    "policy_digest": "91009ac6eaf1421044b3572ce34f709c2f1c5f3bb3cfd82a81f08903e95d7bf5"
+  },
+  {
+    "control_id": "SA-C007",
+    "risk_id": "SA-R007",
+    "test_id": "SA-T007",
+    "owner": "Security Operations",
+    "title": "Vulnerability remediation",
+    "inherent": 16,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "dfdcfa863a91be814ddd55638f7f1a038cb87879977b475ac1ed7db21146d314",
+    "policy_digest": "5a3bf2ae43d344ee5bbdd63501d8a87719b77d477067d249155c11ab0b5b8a62"
+  },
+  {
+    "control_id": "SA-C008",
+    "risk_id": "SA-R008",
+    "test_id": "SA-T008",
+    "owner": "GRC / Procurement",
+    "title": "Third-party and obligations",
+    "inherent": 12,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "c6e464b02f8c5c6bebb8560699f0d4be9c3789cea09e272c6db9870dff123fb5",
+    "policy_digest": "e99df124c6721647f89962ea9940c0564d03d77f863c0f873f2885634a3db08c"
+  },
+  {
+    "control_id": "SA-C009",
+    "risk_id": "SA-R009",
+    "test_id": "SA-T009",
+    "owner": "SRE",
+    "title": "Operational resilience",
+    "inherent": 20,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "UNASSESSED",
+    "reasons": [
+      "No evidence supplied"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": null,
+    "policy_digest": "68236a64da13bced20d6960f5924d56336bf26191413409c844ea0f319cac891"
+  },
+  {
+    "control_id": "SA-C010",
+    "risk_id": "SA-R010",
+    "test_id": "SA-T010",
+    "owner": "SOC",
+    "title": "Logging and response",
+    "inherent": 16,
+    "residual": null,
+    "release_gate": false,
+    "mode": "simulation",
+    "assurance": "normalized claims only; independent assurance pending",
+    "status": "ERROR",
+    "reasons": [
+      "Stale or future evidence"
+    ],
+    "expected_count": null,
+    "observed_count": 0,
+    "source_digest": "65b1bffc4e13433bc540ac889dbb21d007515be08203e9f08873ebd0157620f0",
+    "policy_digest": "64b712d2ee27372f2ed5ddf411676fb9120fee2fc367172e16f5f3eb830fc0fc"
+  }
+]

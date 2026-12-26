@@ -1,0 +1,362 @@
+[
+  {
+    "title": "[ADV LAB] ADV-CTL-001",
+    "body": {
+      "first_seen": "2026-01-17T12:00:00+00:00",
+      "due_at": "2026-01-18T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-CTL-001",
+      "control_id": "CTL-001",
+      "risk_id": "R-001",
+      "owner": "Head of Vehicle Engineering",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-CTL-002",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-16T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-CTL-002",
+      "control_id": "CTL-002",
+      "risk_id": "R-002",
+      "owner": "Head of AI Engineering",
+      "assessment_status": "ERROR",
+      "state": "OVERDUE",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-CTL-003",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-16T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-CTL-003",
+      "control_id": "CTL-003",
+      "risk_id": "R-003",
+      "owner": "Head of IAM",
+      "assessment_status": "ERROR",
+      "state": "OVERDUE",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-CTL-004",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-22T12:00:00+00:00",
+      "severity": "High",
+      "finding_id": "ADV-CTL-004",
+      "control_id": "CTL-004",
+      "risk_id": "R-004",
+      "owner": "Head of Privacy",
+      "assessment_status": "UNASSESSED",
+      "state": "OPEN",
+      "reasons": [
+        "No evidence supplied"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-CTL-005",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-22T12:00:00+00:00",
+      "severity": "High",
+      "finding_id": "ADV-CTL-005",
+      "control_id": "CTL-005",
+      "risk_id": "R-005",
+      "owner": "Head of Compliance",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-CTL-006",
+    "body": {
+      "first_seen": "2026-01-17T12:00:00+00:00",
+      "due_at": "2026-01-18T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-CTL-006",
+      "control_id": "CTL-006",
+      "risk_id": "R-006",
+      "owner": "Head of DevSecOps",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-CTL-007",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-22T12:00:00+00:00",
+      "severity": "High",
+      "finding_id": "ADV-CTL-007",
+      "control_id": "CTL-007",
+      "risk_id": "R-007",
+      "owner": "Head of Security Engineering",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-CTL-008",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-22T12:00:00+00:00",
+      "severity": "High",
+      "finding_id": "ADV-CTL-008",
+      "control_id": "CTL-008",
+      "risk_id": "R-008",
+      "owner": "Head of Procurement",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-CTL-009",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-16T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-CTL-009",
+      "control_id": "CTL-009",
+      "risk_id": "R-009",
+      "owner": "Head of Business Continuity",
+      "assessment_status": "UNASSESSED",
+      "state": "OVERDUE",
+      "reasons": [
+        "No evidence supplied"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-CTL-010",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-22T12:00:00+00:00",
+      "severity": "High",
+      "finding_id": "ADV-CTL-010",
+      "control_id": "CTL-010",
+      "risk_id": "R-010",
+      "owner": "Head of Security Operations",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-SA-C001",
+    "body": {
+      "first_seen": "2026-01-17T12:00:00+00:00",
+      "due_at": "2026-01-18T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-SA-C001",
+      "control_id": "SA-C001",
+      "risk_id": "SA-R001",
+      "owner": "Application Security",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-SA-C002",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-16T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-SA-C002",
+      "control_id": "SA-C002",
+      "risk_id": "SA-R002",
+      "owner": "Cloud Security",
+      "assessment_status": "ERROR",
+      "state": "OVERDUE",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-SA-C003",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-16T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-SA-C003",
+      "control_id": "SA-C003",
+      "risk_id": "SA-R003",
+      "owner": "IAM",
+      "assessment_status": "ERROR",
+      "state": "OVERDUE",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-SA-C004",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-22T12:00:00+00:00",
+      "severity": "High",
+      "finding_id": "ADV-SA-C004",
+      "control_id": "SA-C004",
+      "risk_id": "SA-R004",
+      "owner": "Privacy / Data Governance",
+      "assessment_status": "UNASSESSED",
+      "state": "OPEN",
+      "reasons": [
+        "No evidence supplied"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-SA-C005",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-16T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-SA-C005",
+      "control_id": "SA-C005",
+      "risk_id": "SA-R005",
+      "owner": "AI Security",
+      "assessment_status": "ERROR",
+      "state": "OVERDUE",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-SA-C006",
+    "body": {
+      "first_seen": "2026-01-17T12:00:00+00:00",
+      "due_at": "2026-01-18T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-SA-C006",
+      "control_id": "SA-C006",
+      "risk_id": "SA-R006",
+      "owner": "DevSecOps",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-SA-C007",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-22T12:00:00+00:00",
+      "severity": "High",
+      "finding_id": "ADV-SA-C007",
+      "control_id": "SA-C007",
+      "risk_id": "SA-R007",
+      "owner": "Security Operations",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-SA-C008",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-22T12:00:00+00:00",
+      "severity": "High",
+      "finding_id": "ADV-SA-C008",
+      "control_id": "SA-C008",
+      "risk_id": "SA-R008",
+      "owner": "GRC / Procurement",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-SA-C009",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-16T12:00:00+00:00",
+      "severity": "Critical",
+      "finding_id": "ADV-SA-C009",
+      "control_id": "SA-C009",
+      "risk_id": "SA-R009",
+      "owner": "SRE",
+      "assessment_status": "UNASSESSED",
+      "state": "OVERDUE",
+      "reasons": [
+        "No evidence supplied"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  },
+  {
+    "title": "[ADV LAB] ADV-SA-C010",
+    "body": {
+      "first_seen": "2026-01-15T12:00:00+00:00",
+      "due_at": "2026-01-22T12:00:00+00:00",
+      "severity": "High",
+      "finding_id": "ADV-SA-C010",
+      "control_id": "SA-C010",
+      "risk_id": "SA-R010",
+      "owner": "SOC",
+      "assessment_status": "ERROR",
+      "state": "OPEN",
+      "reasons": [
+        "Stale or future evidence"
+      ],
+      "closure": "Independent retest and approval required"
+    }
+  }
+]

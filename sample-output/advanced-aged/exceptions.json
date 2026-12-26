@@ -1,0 +1,26 @@
+[
+  {
+    "exception_id": "EXC-001",
+    "control_id": "CTL-007",
+    "state": "PENDING",
+    "changes_control_result": false
+  },
+  {
+    "exception_id": "EXC-002",
+    "control_id": "CTL-002",
+    "state": "REJECTED_NON_WAIVABLE",
+    "changes_control_result": false
+  },
+  {
+    "exception_id": "EXC-003",
+    "control_id": "CTL-008",
+    "state": "PENDING",
+    "changes_control_result": false
+  },
+  {
+    "exception_id": "SA-EXC-001",
+    "control_id": "SA-C002",
+    "state": "REJECTED_NON_WAIVABLE",
+    "changes_control_result": false
+  }
+]

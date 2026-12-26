@@ -1,0 +1,86 @@
+[
+  {
+    "finding_id": "FND-001-4cd2833645a3",
+    "asset_id": "collection-error",
+    "failed_checks": [
+      "Evidence unavailable or invalid"
+    ],
+    "control_id": "CTL-001",
+    "risk_id": "R-001",
+    "owner": "Head of Vehicle Engineering",
+    "status": "Open",
+    "retest_required": true
+  },
+  {
+    "finding_id": "FND-003-6d7d1a0613ae",
+    "asset_id": "demo-003-2",
+    "failed_checks": [
+      "mfa_enforced"
+    ],
+    "control_id": "CTL-003",
+    "risk_id": "R-003",
+    "owner": "Head of IAM",
+    "status": "Open",
+    "retest_required": true
+  },
+  {
+    "finding_id": "FND-004-4cd2833645a3",
+    "asset_id": "collection-error",
+    "failed_checks": [
+      "Evidence unavailable or invalid"
+    ],
+    "control_id": "CTL-004",
+    "risk_id": "R-004",
+    "owner": "Head of Privacy",
+    "status": "Open",
+    "retest_required": true
+  },
+  {
+    "finding_id": "FND-007-053619a61ed2",
+    "asset_id": "demo-007-2",
+    "failed_checks": [
+      "baseline_verified"
+    ],
+    "control_id": "CTL-007",
+    "risk_id": "R-007",
+    "owner": "Head of Security Engineering",
+    "status": "Open",
+    "retest_required": true
+  },
+  {
+    "finding_id": "FND-008-c43f1522d4b0",
+    "asset_id": "demo-008-2",
+    "failed_checks": [
+      "assessment_approved"
+    ],
+    "control_id": "CTL-008",
+    "risk_id": "R-008",
+    "owner": "Head of Procurement",
+    "status": "Open",
+    "retest_required": true
+  },
+  {
+    "finding_id": "FND-009-9677a25c821a",
+    "asset_id": "demo-009-2",
+    "failed_checks": [
+      "rto_met"
+    ],
+    "control_id": "CTL-009",
+    "risk_id": "R-009",
+    "owner": "Head of Business Continuity",
+    "status": "Open",
+    "retest_required": true
+  },
+  {
+    "finding_id": "FND-010-c8f45d2efae5",
+    "asset_id": "demo-010-2",
+    "failed_checks": [
+      "telemetry_current"
+    ],
+    "control_id": "CTL-010",
+    "risk_id": "R-010",
+    "owner": "Head of Security Operations",
+    "status": "Open",
+    "retest_required": true
+  }
+]

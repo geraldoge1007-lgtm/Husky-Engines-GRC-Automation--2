@@ -1,0 +1,25 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "CTL-001.json": "719393f6486a93f6446693b9a7a39febbc1417cdf407f82c4fac5c672f1ba3b5",
+    "CTL-002.json": "f75e0dc3d1ddd4c7b967542a7f80f33a7aa2632c6300bf774773e0d413c3d9fd",
+    "CTL-003.json": "c45aa4b5147d26fd0707c906df9b95713083db354b8862649ad2fc0b4b5ac42c",
+    "CTL-004.json": "173eb020b852dc6c0ebe047b4df751ca9d27ea03ef0da9becf74ae6c9684ffce",
+    "CTL-005.json": "e81dc28960c866a14d0ce6475c2cf3d0bc12231365fcf85a63a75c15ed10d06f",
+    "CTL-006.json": "eac93e124072dc8001295e9d24d665406ce9bfd811863e7d7f766936b938b679",
+    "CTL-007.json": "73756712c723c32561d41a8f6659b8977613eaf01b217c6f7d81d3a1bf2959dc",
+    "CTL-008.json": "afe0a77b5dd710fec123a2436cfe52849b2cac3aca661d98608a1558f2ef5775",
+    "CTL-009.json": "615f855c0ce69677487986f97dd4072c74e98b3b6877a1640a83e2580f1f776d",
+    "CTL-010.json": "36fd106bf4a61755f3e60c69bae21907971119098b7d992d71b19dab0fb793d2",
+    "audit-matrix.csv": "d922c44ebb4ee1410617ee9aad41dd26737cb12100db87769f458d3a7347c4e7",
+    "control-results.json": "23bf2651ae481e0e31409357ff501e1048bffea1995b36d17b20e855ff916663",
+    "dashboard.html": "1321a5a44b212fa7eddcd97f421c68f31710f250dc6c0020025a4ac3d25f6fe2",
+    "exception-alert-plan.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "exception-status.json": "e6e97a97fd6e0bf46ca3fbbb3b06efbe9c9d56ddd2150ffc6a6d0057176fdd72",
+    "findings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "obligations.json": "88e0256c7e1a641a6b122d14c6403f028463860d4248f90d9920af62975e4be0",
+    "risk-assessment.json": "1bc555a480c9f17a1d33691e53f3685d2ce744a4bf727bdbebbc6f6f9eab8365",
+    "summary.md": "e9149adf161745cc8983b634e210f68ff0e17ad4402699750e0cffb340aa4f2a"
+  },
+  "warning": "Integrity comparison only; not a signature or proof of authenticity."
+}

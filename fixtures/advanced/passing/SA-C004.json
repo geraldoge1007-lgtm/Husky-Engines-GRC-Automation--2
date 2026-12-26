@@ -1,0 +1,26 @@
+{
+  "environment": "simulation",
+  "source": "Synthetic normalized adapter claims; no live system",
+  "control_id": "SA-C004",
+  "collected_at": "2026-01-15T10:00:00Z",
+  "complete": true,
+  "expected_count": 2,
+  "records": [
+    {
+      "asset_id": "SA-C004-demo-1",
+      "classification_approved": true,
+      "sharing_restricted": true,
+      "residency_met": true,
+      "retention_met": true,
+      "deletion_hold_tested": true
+    },
+    {
+      "asset_id": "SA-C004-demo-2",
+      "classification_approved": true,
+      "sharing_restricted": true,
+      "residency_met": true,
+      "retention_met": true,
+      "deletion_hold_tested": true
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+mappings:
+- control_id: CTL-001
+  nist_800_53_rev5:
+  - SC-7
+  - SC-8
+  - SI-7
+  iso_27001_2022_annex_a:
+  - A.8.20
+  - A.8.22
+  - A.8.24
+  additional_alignment: ISO/SAE 21434
+  qualification: Representative; validate applicability and test scope
+- control_id: CTL-002
+  nist_800_53_rev5:
+  - RA-3
+  - SA-11
+  - CA-7
+  iso_27001_2022_annex_a:
+  - A.8.25
+  - A.8.29
+  - A.8.32
+  additional_alignment: NIST AI RMF; ISO 42001; ISO 21448
+  qualification: Representative; validate applicability and test scope
+- control_id: CTL-003
+  nist_800_53_rev5:
+  - AC-2
+  - AC-3
+  - AC-6
+  - IA-2
+  iso_27001_2022_annex_a:
+  - A.5.15
+  - A.5.16
+  - A.5.17
+  - A.5.18
+  - A.8.2
+  - A.8.5
+  additional_alignment: NIST CSF Protect
+  qualification: Representative; validate applicability and test scope
+- control_id: CTL-004
+  nist_800_53_rev5:
+  - SC-28
+  - PT-2
+  - PT-3
+  - SI-12
+  iso_27001_2022_annex_a:
+  - A.5.31
+  - A.5.34
+  - A.8.24
+  additional_alignment: Applicable privacy legislation
+  qualification: Representative; validate applicability and test scope
+- control_id: CTL-005
+  nist_800_53_rev5:
+  - PL-2
+  - CA-2
+  - CA-5
+  iso_27001_2022_annex_a:
+  - A.5.31
+  - A.5.35
+  - A.5.36
+  additional_alignment: Applicable FAR/DFARS/CMMC
+  qualification: Representative; validate applicability and test scope
+- control_id: CTL-006
+  nist_800_53_rev5:
+  - SA-10
+  - SA-11
+  - SR-4
+  - SR-11
+  - SI-7
+  iso_27001_2022_annex_a:
+  - A.8.25
+  - A.8.28
+  - A.8.29
+  - A.8.32
+  additional_alignment: NIST SSDF; UNECE R156 where applicable
+  qualification: Representative; validate applicability and test scope
+- control_id: CTL-007
+  nist_800_53_rev5:
+  - RA-5
+  - SI-2
+  - CM-2
+  - CM-6
+  iso_27001_2022_annex_a:
+  - A.8.8
+  - A.8.9
+  additional_alignment: CIS Controls 4 and 7
+  qualification: Representative; validate applicability and test scope
+- control_id: CTL-008
+  nist_800_53_rev5:
+  - SR-3
+  - SR-5
+  - SR-6
+  - SA-9
+  iso_27001_2022_annex_a:
+  - A.5.19
+  - A.5.20
+  - A.5.21
+  - A.5.22
+  - A.5.23
+  additional_alignment: NIST CSF GV.SC
+  qualification: Representative; validate applicability and test scope
+- control_id: CTL-009
+  nist_800_53_rev5:
+  - CP-2
+  - CP-4
+  - CP-9
+  - CP-10
+  iso_27001_2022_annex_a:
+  - A.5.29
+  - A.5.30
+  - A.8.13
+  - A.8.14
+  additional_alignment: ISO 22301
+  qualification: Representative; validate applicability and test scope
+- control_id: CTL-010
+  nist_800_53_rev5:
+  - AU-2
+  - AU-6
+  - SI-4
+  - IR-4
+  - IR-6
+  - IR-8
+  iso_27001_2022_annex_a:
+  - A.8.15
+  - A.8.16
+  - A.5.24
+  - A.5.25
+  - A.5.26
+  - A.5.27
+  - A.5.28
+  additional_alignment: NIST CSF Detect, Respond, Recover
+  qualification: Representative; validate applicability and test scope

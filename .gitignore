@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+out/
+evidence/
+.env
+*.tfstate*
+.terraform/
+*.tfplan
+*.tfvars
+!*.example.tfvars
+# Additional local credential and tooling exclusions
+gha-creds-*.json
+*.pem
+*.key
+.env.*
+!.env.example
+.vscode/settings.local.json
+.terraform.lock.hcl.tmp

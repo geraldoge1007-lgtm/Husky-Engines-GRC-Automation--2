@@ -1,0 +1,18 @@
+status: Proposed
+thresholds:
+  Low:
+  - 1
+  - 5
+  Moderate:
+  - 6
+  - 11
+  High:
+  - 12
+  - 19
+  Critical:
+  - 20
+  - 25
+safety_escalation: Mandatory regardless of score
+acceptance: Human approval only
+development: Isolated experimentation permitted; mandatory production controls cannot
+  be waived

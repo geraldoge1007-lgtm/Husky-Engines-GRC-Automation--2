@@ -1,0 +1,51 @@
+test_ai_signature_fails_closed (test_advanced.AdvancedTests.test_ai_signature_fails_closed) ... ok
+test_api_mock_response (test_advanced.AdvancedTests.test_api_mock_response) ... ok
+test_api_rejects_bad_origin_and_missing_credentials (test_advanced.AdvancedTests.test_api_rejects_bad_origin_and_missing_credentials) ... ok
+test_every_control_positive_negative_missing_stale (test_advanced.AdvancedTests.test_every_control_positive_negative_missing_stale) ... ok
+test_expired_exception (test_advanced.AdvancedTests.test_expired_exception) ... ok
+test_inventory_duplicate_and_environment (test_advanced.AdvancedTests.test_inventory_duplicate_and_environment) ... ok
+test_manifest_tampering_and_extra_files (test_advanced.AdvancedTests.test_manifest_tampering_and_extra_files) ... ok
+test_nonwaivable_exception (test_advanced.AdvancedTests.test_nonwaivable_exception) ... ok
+test_sla_keeps_first_seen (test_advanced.AdvancedTests.test_sla_keeps_first_seen) ... ok
+test_storage (test_advanced.AdvancedTests.test_storage) ... ok
+test_tenant (test_advanced.AdvancedTests.test_tenant) ... ok
+test_vulnerability_age (test_advanced.AdvancedTests.test_vulnerability_age) ... ok
+test_all_controls_positive_and_each_check_negative (test_engine.Tests.test_all_controls_positive_and_each_check_negative) ... ok
+test_boundaries (test_engine.Tests.test_boundaries) ... ok
+test_case_scores (test_engine.Tests.test_case_scores) ... ok
+test_exception_states (test_engine.Tests.test_exception_states) ... ok
+test_http_mock (test_engine.Tests.test_http_mock) ... 127.0.0.1 - - [26/Dec/2026 12:29:25] "GET /passing/CTL-001.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:25] "GET /passing/CTL-002.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:25] "GET /passing/CTL-003.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:25] "GET /passing/CTL-004.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:25] "GET /passing/CTL-005.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:25] "GET /passing/CTL-006.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:25] "GET /passing/CTL-007.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:25] "GET /passing/CTL-008.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:25] "GET /passing/CTL-009.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 12:29:25] "GET /passing/CTL-010.json HTTP/1.1" 200 -
+ok
+test_iam_rate (test_engine.Tests.test_iam_rate) ... ok
+test_invalid_risk (test_engine.Tests.test_invalid_risk) ... ok
+test_manifest_and_dashboard (test_engine.Tests.test_manifest_and_dashboard) ... ok
+test_missing_source (test_engine.Tests.test_missing_source) ... ok
+test_model_identity (test_engine.Tests.test_model_identity) ... ok
+test_safety_escalation (test_engine.Tests.test_safety_escalation) ... ok
+test_scope_and_population (test_engine.Tests.test_scope_and_population) ... ok
+test_create_mock (test_remediation.RemediationTests.test_create_mock) ... ok
+test_no_duplicate_issue_mock (test_remediation.RemediationTests.test_no_duplicate_issue_mock) ... ok
+test_plan_idempotent_and_integrity_checked (test_remediation.RemediationTests.test_plan_idempotent_and_integrity_checked) ... ok
+test_reopen_mock (test_remediation.RemediationTests.test_reopen_mock) ... ok
+test_catalog (test_saas_extension.SaaSTests.test_catalog) ... ok
+test_release (test_saas_extension.SaaSTests.test_release) ... ok
+test_storage (test_saas_extension.SaaSTests.test_storage) ... ok
+test_tenant (test_saas_extension.SaaSTests.test_tenant) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.716s
+
+OK
+created
+Existing issue #7: FND-003-test (not duplicated)
+reopened
+Existing issue #7: FND-003-test (not duplicated)

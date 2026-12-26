@@ -1,0 +1,50 @@
+exceptions:
+- exception_id: EXC-001
+  control_id: CTL-007
+  risk_id: R-007
+  rating: High
+  subject: demo-007-2
+  reason: Legacy logistics patch compatibility testing
+  status: Pending
+  non_waivable: false
+  requested_days: 30
+  approved_at: null
+  expires_at: null
+  approvals: []
+  compensating_controls:
+  - Isolation
+  - Restricted access
+  - Enhanced monitoring
+  compensating_verified: false
+  remediation: Test and deploy patch, then independent retest
+- exception_id: EXC-002
+  control_id: CTL-002
+  risk_id: R-002
+  rating: Critical
+  subject: demo-model
+  reason: Request to release without safety validation
+  status: Rejected
+  non_waivable: true
+  requested_days: 0
+  approved_at: null
+  expires_at: null
+  approvals: []
+  compensating_controls: []
+  compensating_verified: false
+  remediation: Continue isolated testing; block promotion
+- exception_id: EXC-003
+  control_id: CTL-008
+  risk_id: R-008
+  rating: Moderate
+  subject: demo-008-2
+  reason: Supplier assessment pending review
+  status: Pending
+  non_waivable: false
+  requested_days: 30
+  approved_at: null
+  expires_at: null
+  approvals: []
+  compensating_controls:
+  - Restrict onboarding
+  compensating_verified: false
+  remediation: Complete assessment and independently review

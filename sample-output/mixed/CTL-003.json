@@ -1,0 +1,52 @@
+{
+  "control_id": "CTL-003",
+  "risk_id": "R-003",
+  "test_id": "TST-003",
+  "owner": "Head of IAM",
+  "environment": "simulation",
+  "assessment_method": "automated subset",
+  "assessment_as_of": "2026-01-15T12:00:00Z",
+  "executed_at": "2026-12-26T05:04:29.609399+00:00",
+  "commit_sha": "local",
+  "run_id": "local",
+  "run_attempt": "local",
+  "execution_identity": "local",
+  "source": "IAM and PAM",
+  "source_sha256": "c89e35caa0f097a2bfe486a789250f9d929d2524fea1fdefac864e6851fe9c39",
+  "policy_sha256": "6bef57a1c5a77dee5be3d708fbf7c42b2aba9b23e755942febf34d448cfdc473",
+  "engine_sha256": "c5c3df49d3be26d702ffef6582d5e3994dcbb7d27a8609d8a26c53075b1ff9c4",
+  "target_percent": 100,
+  "status": "FAIL",
+  "observed_percent": 50.0,
+  "population": 2,
+  "findings": [
+    {
+      "finding_id": "FND-003-6d7d1a0613ae",
+      "asset_id": "demo-003-2",
+      "failed_checks": [
+        "mfa_enforced"
+      ]
+    }
+  ],
+  "errors": [],
+  "source_collected_at": "2026-01-15T10:00:00Z",
+  "mapping": {
+    "control_id": "CTL-003",
+    "nist_800_53_rev5": [
+      "AC-2",
+      "AC-3",
+      "AC-6",
+      "IA-2"
+    ],
+    "iso_27001_2022_annex_a": [
+      "A.5.15",
+      "A.5.16",
+      "A.5.17",
+      "A.5.18",
+      "A.8.2",
+      "A.8.5"
+    ],
+    "additional_alignment": "NIST CSF Protect",
+    "qualification": "Representative; validate applicability and test scope"
+  }
+}

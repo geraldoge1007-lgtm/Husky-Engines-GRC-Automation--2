@@ -1,0 +1,82 @@
+name: SaaS security scanning
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: pip install bandit
+      - run: mkdir -p out/sast
+      - run: bandit -r saas grc advanced -ll -f json -o out/sast/bandit.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: sast-results
+          path: out/sast/
+  dependency:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: pip install pip-audit
+      - run: mkdir -p out/dependency
+      - run: pip-audit -r requirements.txt --format json --output out/dependency/core.json
+      - if: success() || failure()
+        run: pip-audit -r saas/requirements-cloud.txt --format json --output out/dependency/cloud.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: dependency-results
+          path: out/dependency/
+  iac:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: pip install checkov
+      - run: mkdir -p out/iac
+      - run: checkov -d infrastructure/gcp-storage --framework terraform --output json > out/iac/checkov.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: iac-results
+          path: out/iac/
+  # Trivy invokes actual scanning; tag must be reviewed/pinned before production.
+  secrets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: aquasecurity/trivy-action@0.28.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          scanners: secret
+          format: json
+          output: trivy-secrets.json
+          exit-code: '1'
+      # Secret scan output can contain matches. Do not publish raw reports.
+      - if: always()
+        run: rm -f trivy-secrets.json
