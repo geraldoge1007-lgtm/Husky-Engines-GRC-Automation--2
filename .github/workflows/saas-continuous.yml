@@ -20,7 +20,7 @@ jobs:
       - run: python -m saas.report --scenario mixed --out out/saas
       - run: python -m grc verify out/saas
       - run: python -m grc.remediation out/saas > out/remediation-preview.json
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
           name: saas-simulated-assessment

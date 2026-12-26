@@ -31,7 +31,7 @@ jobs:
           if [ "$DENY_DEMO" = "true" ]; then fixture=fixtures/release-denied.json; fi
           opa eval --format=json -d policies/ai_release.rego -i "$fixture" 'data.husky.ai_release' > out/opa/decision.json
           opa eval --fail -d policies/ai_release.rego -i "$fixture" 'data.husky.ai_release.allow == true'
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
           name: simulated-ai-gate
