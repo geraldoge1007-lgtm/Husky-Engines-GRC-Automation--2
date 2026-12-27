@@ -1,4 +1,4 @@
-# Box-aligned Enterprise SaaS extension
+# Aligned Enterprise SaaS extension
 
 Retains the original Husky Engine project; adds fictional SaaS risks and implementation examples. No claim about Box's internal architecture or certification.
 
