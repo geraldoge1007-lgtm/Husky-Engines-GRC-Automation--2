@@ -1,5 +1,5 @@
 # Husky Engines · Advanced GRC Automation Engineering Portfolio
-**Fictional end-to-end enterprise SaaS lab, Box-aligned by domain, not Box internal systems.** No cloud resources created, no GitHub account modified, no production assurance. All 20 source risk/control IDs retained.
+**Fictional end-to-end enterprise SaaS lab, Aligned by domain, not Box internal systems.** No cloud resources created, no GitHub account modified, no production assurance. All 20 source risk/control IDs retained.
 
 ## Start here
 1. Extract the outer ZIP. In VS Code open only the inner husky-engines-grc-automation folder.
