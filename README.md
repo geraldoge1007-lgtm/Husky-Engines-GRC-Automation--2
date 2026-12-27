@@ -1,3 +1,103 @@
+
+<h1 align="center">Gerald Onyekwe</h1>
+
+<h3 align="center">
+GRC & Controls Automation Engineer
+</h3>
+
+<p align="center">
+Cloud Security | DevSecOps | AI Governance
+</p>
+
+<p align="center">
+CISA | CCSK | CMMC CCP | CMMC CCA | Security+ | PenTest+
+</p>
+
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="YOUR_GITHUB_URL">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+I design, build and automate security and compliance controls through code: Python, PowerShell, cloud security across GCP, AWS and Azure, DevSecOps pipelines, continuous compliance monitoring and AI security governance.
+
+I translate regulatory requirements into scalable, testable engineering controls that support secure software delivery and audit readiness.
+
+I have 6+ years of experience in cybersecurity and controls automation across technology, financial services and healthcare. I hold CISA, CCSK, CMMC Certified Professional (CCP), CMMC Certified Assessor (CCA), Security+ and PenTest+ certifications, alongside a Master's degree in Mechanical Engineering from the University of Hertfordshire.
+
+My portfolio focuses on practical GRC engineering projects that demonstrate how to identify risks, design controls, automate testing, collect audit evidence and continuously monitor control effectiveness.
+
+## Core Expertise
+
+- GRC Engineering & Controls Automation
+- Compliance as Code
+- Cloud Security — GCP, AWS and Azure
+- DevSecOps & SDLC Security
+- AI Security & Data Governance
+- Continuous Controls Monitoring
+- Automated Audit Evidence Collection
+- Cyber Risk Quantification
+- Zero Trust Architecture
+- Identity & Access Management
+- CMMC Level 2 Security Controls Assessment
+- Regulatory Compliance & Audit Readiness
+
+## Professional Certifications
+
+![CISA](https://img.shields.io/badge/CISA-ISACA-blue?style=for-the-badge)
+![CCSK](https://img.shields.io/badge/CCSK-Cloud_Security_Alliance-green?style=for-the-badge)
+![CCP](https://img.shields.io/badge/CMMC-CCP-003366?style=for-the-badge)
+![CCA](https://img.shields.io/badge/CMMC-CCA-003366?style=for-the-badge)
+![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=for-the-badge)
+![PenTest+](https://img.shields.io/badge/CompTIA-PenTest%2B-red?style=for-the-badge)
+
+- Certified Information Systems Auditor (CISA)
+- Certificate of Cloud Security Knowledge (CCSK)
+- CMMC Certified Professional (CCP)
+- CMMC Certified Assessor (CCA)
+- CompTIA Security+
+- CompTIA PenTest+
+
+## Frameworks & Standards
+
+![NIST](https://img.shields.io/badge/NIST-800--53-blue)
+![NIST](https://img.shields.io/badge/NIST-800--171-blue)
+![ISO](https://img.shields.io/badge/ISO-27001-green)
+![SOC2](https://img.shields.io/badge/SOC-2-orange)
+![PCI](https://img.shields.io/badge/PCI-DSS-red)
+![FedRAMP](https://img.shields.io/badge/FedRAMP-Compliance-blue)
+![CMMC](https://img.shields.io/badge/CMMC-Level_2-purple)
+
+## Technologies & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge)
+![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge)
+
+## Engineering Philosophy
+
+**Think like an analyst. Build like an engineer. Test like an auditor.**
+
+My goal is to move GRC beyond manual assessments and periodic audits toward continuous, automated, risk-driven security assurance.
+
+---
+
+<p align="center">
+  <b>Engineering Security. Automating Compliance. Enabling Trust.</b>
+</p>
+
+
+
+
+
 # Husky Engines · Advanced GRC Automation Engineering Portfolio
 **Fictional end-to-end enterprise SaaS lab, Aligned by domain, internal systems.** No cloud resources created, no GitHub account modified, no production assurance. All 20 source risk/control IDs retained.
 
