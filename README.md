@@ -163,5 +163,5 @@ Read [Windows lab guide](docs/WINDOWS-LAB-GUIDE.md). See [eight-stage traceabili
 
 Source: attached fictional case study pp. 1–53. Representative mappings (pp. 23–24); risk inputs (pp. 21–22); control design (pp. 25–30); AI governance (pp. 31–37); evidence (pp. 39–43); exceptions (pp. 43–45); reporting and roadmap (pp. 46–51).
 
-## Box-aligned SaaS extension
-See [docs/BOX-EXTENSION.md](docs/BOX-EXTENSION.md) for GCP, four-framework crosswalk, tenant isolation, AI validation, actual scanner workflow templates and SaaS reporting.
+## SaaS extension
+See [the SaaS extension guide](docs/BOX-EXTENSION.md) for GCP, four-framework crosswalk, tenant isolation, AI validation, actual scanner workflow templates and SaaS reporting.
